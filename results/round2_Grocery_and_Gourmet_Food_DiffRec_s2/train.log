@@ -1,0 +1,78 @@
+INFO:root:Reading data from "C:\Users\<user>\Desktop\机器学习\学期大作业\ReChorus\data", dataset = "Grocery_and_Gourmet_Food" 
+INFO:root:Counting dataset statistics...
+INFO:root:"# user": 14681, "# item": 8713, "# entry": 151254
+INFO:root:Optimizer: AdamW
+INFO:root:{'epoch': 1, 'loss': 16.267057876410714, 'train_seconds': 6.390821799999685}
+INFO:root:{'epoch': 2, 'loss': 15.865787993584227, 'train_seconds': 4.388933399997768}
+INFO:root:{'epoch': 3, 'loss': 15.672514744530845, 'train_seconds': 4.495407099999284}
+INFO:root:{'epoch': 4, 'loss': 15.496751458627156, 'train_seconds': 4.49852219999957}
+INFO:root:{'epoch': 5, 'loss': 15.25347583319316, 'train_seconds': 4.46562350000022, 'dev': {'Recall@20': 0.02819971391594578, 'NDCG@20': 0.011308350910387505}}
+INFO:root:{'epoch': 6, 'loss': 15.141885430252456, 'train_seconds': 4.2090640000023996}
+INFO:root:{'epoch': 7, 'loss': 15.057214378840753, 'train_seconds': 4.379011400000309}
+INFO:root:{'epoch': 8, 'loss': 15.015654462421935, 'train_seconds': 4.234107500000391}
+INFO:root:{'epoch': 9, 'loss': 14.953185852129018, 'train_seconds': 4.235436099999788}
+INFO:root:{'epoch': 10, 'loss': 14.768429762846479, 'train_seconds': 4.217851999997947, 'dev': {'Recall@20': 0.05312989578366596, 'NDCG@20': 0.021063450508109732}}
+INFO:root:{'epoch': 11, 'loss': 14.783658597561985, 'train_seconds': 4.4136084999991}
+INFO:root:{'epoch': 12, 'loss': 14.694452870961578, 'train_seconds': 4.3235141999975895}
+INFO:root:{'epoch': 13, 'loss': 14.667290067618481, 'train_seconds': 4.218750400003046}
+INFO:root:{'epoch': 14, 'loss': 14.695610561009406, 'train_seconds': 4.220877800002199}
+INFO:root:{'epoch': 15, 'loss': 14.649762239117672, 'train_seconds': 4.257793400000082, 'dev': {'Recall@20': 0.06143995640623936, 'NDCG@20': 0.02437460801262298}}
+INFO:root:{'epoch': 16, 'loss': 14.483238608919867, 'train_seconds': 4.225171400001273}
+INFO:root:{'epoch': 17, 'loss': 14.493943364998895, 'train_seconds': 4.220066599998972}
+INFO:root:{'epoch': 18, 'loss': 14.482178637209815, 'train_seconds': 4.173741299997346}
+INFO:root:{'epoch': 19, 'loss': 14.391728572946882, 'train_seconds': 4.1992669999999634}
+INFO:root:{'epoch': 20, 'loss': 14.361179582808962, 'train_seconds': 4.178098200001841, 'dev': {'Recall@20': 0.06423268169743206, 'NDCG@20': 0.026026239579858505}}
+INFO:root:{'epoch': 21, 'loss': 14.364749447016603, 'train_seconds': 4.511866699998791}
+INFO:root:{'epoch': 22, 'loss': 14.281715221322456, 'train_seconds': 4.243254799999704}
+INFO:root:{'epoch': 23, 'loss': 14.357888583001248, 'train_seconds': 8.072879899998952}
+INFO:root:{'epoch': 24, 'loss': 14.378407805981924, 'train_seconds': 7.7417657999976655}
+INFO:root:{'epoch': 25, 'loss': 14.271345124296795, 'train_seconds': 10.211835099999007, 'dev': {'Recall@20': 0.07097609154689735, 'NDCG@20': 0.029483423556247588}}
+INFO:root:{'epoch': 26, 'loss': 14.137998684438324, 'train_seconds': 5.907363599999371}
+INFO:root:{'epoch': 27, 'loss': 14.23519549655643, 'train_seconds': 5.135659100000339}
+INFO:root:{'epoch': 28, 'loss': 14.218007658972226, 'train_seconds': 5.139081299999816}
+INFO:root:{'epoch': 29, 'loss': 14.15905208421064, 'train_seconds': 5.2031315000022005}
+INFO:root:{'epoch': 30, 'loss': 14.12812307055929, 'train_seconds': 5.2073098000000755, 'dev': {'Recall@20': 0.07315577957904774, 'NDCG@20': 0.03083987502985785}}
+INFO:root:{'epoch': 31, 'loss': 14.081099580460275, 'train_seconds': 5.2561467999985325}
+INFO:root:{'epoch': 32, 'loss': 14.138152734332733, 'train_seconds': 5.259366599999339}
+INFO:root:{'epoch': 33, 'loss': 14.023792691560041, 'train_seconds': 5.313141099999484}
+INFO:root:{'epoch': 34, 'loss': 13.972920190475469, 'train_seconds': 5.17566639999859}
+INFO:root:{'epoch': 35, 'loss': 13.97783835546652, 'train_seconds': 5.130061399999249, 'dev': {'Recall@20': 0.07533546761119815, 'NDCG@20': 0.031933481760013406}}
+INFO:root:{'epoch': 36, 'loss': 13.96583103381744, 'train_seconds': 5.193116000002192}
+INFO:root:{'epoch': 37, 'loss': 13.931915719208522, 'train_seconds': 5.357797500000743}
+INFO:root:{'epoch': 38, 'loss': 13.948402621431553, 'train_seconds': 5.119381900000008}
+INFO:root:{'epoch': 39, 'loss': 13.986424012343047, 'train_seconds': 5.238903199999186}
+INFO:root:{'epoch': 40, 'loss': 13.94879235355919, 'train_seconds': 5.164748600000166, 'dev': {'Recall@20': 0.07628908112526395, 'NDCG@20': 0.03257157523932823}}
+INFO:root:{'epoch': 41, 'loss': 13.842672136238253, 'train_seconds': 5.6203750999993645}
+INFO:root:{'epoch': 42, 'loss': 13.989537141145219, 'train_seconds': 5.265696999998909}
+INFO:root:{'epoch': 43, 'loss': 13.840795061529558, 'train_seconds': 5.37781460000042}
+INFO:root:{'epoch': 44, 'loss': 13.854286960577701, 'train_seconds': 5.076600000000326}
+INFO:root:{'epoch': 45, 'loss': 14.002295709099908, 'train_seconds': 5.0909019999999146, 'dev': {'Recall@20': 0.07710646413732035, 'NDCG@20': 0.033029193453839756}}
+INFO:root:{'epoch': 46, 'loss': 13.817321278295697, 'train_seconds': 10.954483000001346}
+INFO:root:{'epoch': 47, 'loss': 13.92828995752148, 'train_seconds': 12.247641099998873, 'dev': {'Recall@20': 0.07765138614535795, 'NDCG@20': 0.033367702250061186}}
+INFO:root:Load model from C:\Users\<user>\Desktop\机器学习\学期大作业\ReChorus\results\round2_Grocery_and_Gourmet_Food_DiffRec_s2\best.pt
+INFO:root:{
+  "dev": {
+    "Recall@10": 0.049724133233430966,
+    "NDCG@10": 0.02634240722710156,
+    "Recall@20": 0.07765138614535795,
+    "NDCG@20": 0.033367702250061186
+  },
+  "test": {
+    "Recall@10": 0.03426197125536408,
+    "NDCG@10": 0.018011791159102515,
+    "Recall@20": 0.05244874327361896,
+    "NDCG@20": 0.022565349801178428
+  },
+  "best_epoch": 47,
+  "epochs_completed": 47,
+  "stop_reason": "time_budget",
+  "elapsed_seconds": 342.1272124999996,
+  "parameters": 1124791,
+  "training_examples_per_epoch": 14681,
+  "python": "3.13.3",
+  "torch": "2.11.0+cpu",
+  "numpy": "2.2.4",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "rechorus_commit": "c164ec4303cc20ddcfbd1b57de366a481811d1e5",
+  "protocol": "user-macro full ranking; train-only model input; train mask for dev; train+dev mask for test"
+}

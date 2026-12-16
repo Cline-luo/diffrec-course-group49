@@ -1,0 +1,32 @@
+INFO:root:Reading data from "C:\Users\<user>\Desktop\机器学习\学期大作业\ReChorus\data", dataset = "Grocery_smoke" 
+INFO:root:Counting dataset statistics...
+INFO:root:"# user": 128, "# item": 1023, "# entry": 1291
+INFO:root:Optimizer: Adam
+INFO:root:Epoch 1     loss=0.6932 [3.6 s]	dev=(NDCG@20:0.0056,Recall@20:0.0156) [0.1 s] *
+INFO:root:Epoch 2     loss=0.6929 [0.2 s]	dev=(NDCG@20:0.0091,Recall@20:0.0234) [0.1 s] *
+INFO:root:
+Best Iter(dev)=    2	 dev=(NDCG@20:0.0091,Recall@20:0.0234) [4.0 s] 
+INFO:root:Load model from C:\Users\<user>\Desktop\机器学习\学期大作业\ReChorus\results\smoke_bprmf\best.pt
+INFO:root:{
+  "dev": {
+    "Recall@10": 0.015625,
+    "NDCG@10": 0.007187457655385511,
+    "Recall@20": 0.0234375,
+    "NDCG@20": 0.00909879001568415
+  },
+  "test": {
+    "Recall@10": 0.0,
+    "NDCG@10": 0.0,
+    "Recall@20": 0.0078125,
+    "NDCG@20": 0.001873534895063527
+  },
+  "elapsed_seconds": 4.03746639999963,
+  "parameters": 18448,
+  "training_examples_per_epoch": 1035,
+  "python": "3.13.3",
+  "torch": "2.11.0+cpu",
+  "numpy": "2.2.4",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "rechorus_commit": "c164ec4303cc20ddcfbd1b57de366a481811d1e5",
+  "protocol": "user-macro full ranking; train-only model input; train mask for dev; train+dev mask for test"
+}

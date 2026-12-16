@@ -1,0 +1,167 @@
+{
+  "completed": {
+    "paperstudy_MovieLens_DiffRec_importance_s0": {
+      "dev": {
+        "Recall@10": 0.05398293526107234,
+        "NDCG@10": 0.08262916831718387,
+        "Recall@20": 0.10129090165216671,
+        "NDCG@20": 0.08913251047585483
+      },
+      "test": {
+        "Recall@10": 0.07004214965142755,
+        "NDCG@10": 0.08049646310742867,
+        "Recall@20": 0.10601404541225525,
+        "NDCG@20": 0.08716782503436704
+      },
+      "selection_metric": "Recall@20",
+      "best_epoch": 45,
+      "epochs_completed": 65,
+      "stop_reason": "early_stopping",
+      "elapsed_seconds": 186.37268480000012,
+      "parameters": 1881535,
+      "training_examples_per_epoch": 6032,
+      "python": "3.13.3",
+      "torch": "2.11.0+cpu",
+      "numpy": "2.2.4",
+      "platform": "Windows-11-10.0.26300-SP0",
+      "rechorus_commit": "c164ec4303cc20ddcfbd1b57de366a481811d1e5",
+      "protocol": "user-macro full ranking; train-only model input; train mask for dev; train+dev mask for test"
+    },
+    "paperstudy_MovieLens_DiffRec_uniform_s0": {
+      "dev": {
+        "Recall@10": 0.04808398752219548,
+        "NDCG@10": 0.08024406702087017,
+        "Recall@20": 0.09865815462989622,
+        "NDCG@20": 0.0897841653889625
+      },
+      "test": {
+        "Recall@10": 0.07050234774400856,
+        "NDCG@10": 0.084299548418693,
+        "Recall@20": 0.11148107404112599,
+        "NDCG@20": 0.09232252892050767
+      },
+      "selection_metric": "Recall@20",
+      "best_epoch": 60,
+      "epochs_completed": 80,
+      "stop_reason": "early_stopping",
+      "elapsed_seconds": 226.0763371999999,
+      "parameters": 1881535,
+      "training_examples_per_epoch": 6032,
+      "python": "3.13.3",
+      "torch": "2.11.0+cpu",
+      "numpy": "2.2.4",
+      "platform": "Windows-11-10.0.26300-SP0",
+      "rechorus_commit": "c164ec4303cc20ddcfbd1b57de366a481811d1e5",
+      "protocol": "user-macro full ranking; train-only model input; train mask for dev; train+dev mask for test"
+    },
+    "paperstudy_MovieLens_DiffRec_importance_s1": {
+      "dev": {
+        "Recall@10": 0.05405456257240173,
+        "NDCG@10": 0.08396439744717335,
+        "Recall@20": 0.0953906697766198,
+        "NDCG@20": 0.08895585396595718
+      },
+      "test": {
+        "Recall@10": 0.07008320754829989,
+        "NDCG@10": 0.08414504768447707,
+        "Recall@20": 0.10499157672468525,
+        "NDCG@20": 0.09036604479550063
+      },
+      "selection_metric": "Recall@20",
+      "best_epoch": 35,
+      "epochs_completed": 55,
+      "stop_reason": "early_stopping",
+      "elapsed_seconds": 141.75537350000013,
+      "parameters": 1881535,
+      "training_examples_per_epoch": 6032,
+      "python": "3.13.3",
+      "torch": "2.11.0+cpu",
+      "numpy": "2.2.4",
+      "platform": "Windows-11-10.0.26300-SP0",
+      "rechorus_commit": "c164ec4303cc20ddcfbd1b57de366a481811d1e5",
+      "protocol": "user-macro full ranking; train-only model input; train mask for dev; train+dev mask for test"
+    },
+    "paperstudy_MovieLens_DiffRec_uniform_s1": {
+      "dev": {
+        "Recall@10": 0.06080456721275515,
+        "NDCG@10": 0.08348193545483562,
+        "Recall@20": 0.09592952352101936,
+        "NDCG@20": 0.09067704881442037
+      },
+      "test": {
+        "Recall@10": 0.05870496725685593,
+        "NDCG@10": 0.07518466841314948,
+        "Recall@20": 0.10612928095043528,
+        "NDCG@20": 0.0835575017212166
+      },
+      "selection_metric": "Recall@20",
+      "best_epoch": 95,
+      "epochs_completed": 100,
+      "stop_reason": "epoch_limit",
+      "elapsed_seconds": 341.86396289999993,
+      "parameters": 1881535,
+      "training_examples_per_epoch": 6032,
+      "python": "3.13.3",
+      "torch": "2.11.0+cpu",
+      "numpy": "2.2.4",
+      "platform": "Windows-11-10.0.26300-SP0",
+      "rechorus_commit": "c164ec4303cc20ddcfbd1b57de366a481811d1e5",
+      "protocol": "user-macro full ranking; train-only model input; train mask for dev; train+dev mask for test"
+    },
+    "paperstudy_MovieLens_DiffRec_importance_s2": {
+      "dev": {
+        "Recall@10": 0.05919505911972272,
+        "NDCG@10": 0.08270179496071593,
+        "Recall@20": 0.103715705094286,
+        "NDCG@20": 0.09131107592294418
+      },
+      "test": {
+        "Recall@10": 0.06644425194039322,
+        "NDCG@10": 0.077225143911319,
+        "Recall@20": 0.11509985528216436,
+        "NDCG@20": 0.08931191463244569
+      },
+      "selection_metric": "Recall@20",
+      "best_epoch": 75,
+      "epochs_completed": 95,
+      "stop_reason": "early_stopping",
+      "elapsed_seconds": 361.7683146999998,
+      "parameters": 1881535,
+      "training_examples_per_epoch": 6032,
+      "python": "3.13.3",
+      "torch": "2.11.0+cpu",
+      "numpy": "2.2.4",
+      "platform": "Windows-11-10.0.26300-SP0",
+      "rechorus_commit": "c164ec4303cc20ddcfbd1b57de366a481811d1e5",
+      "protocol": "user-macro full ranking; train-only model input; train mask for dev; train+dev mask for test"
+    },
+    "paperstudy_MovieLens_DiffRec_uniform_s2": {
+      "dev": {
+        "Recall@10": 0.05737012959592877,
+        "NDCG@10": 0.09072517579488229,
+        "Recall@20": 0.09322878765441894,
+        "NDCG@20": 0.09258192969949759
+      },
+      "test": {
+        "Recall@10": 0.06087982596029398,
+        "NDCG@10": 0.081469728385962,
+        "Recall@20": 0.09288737542020467,
+        "NDCG@20": 0.08758726220815422
+      },
+      "selection_metric": "Recall@20",
+      "best_epoch": 35,
+      "epochs_completed": 55,
+      "stop_reason": "early_stopping",
+      "elapsed_seconds": 193.00847049999993,
+      "parameters": 1881535,
+      "training_examples_per_epoch": 6032,
+      "python": "3.13.3",
+      "torch": "2.11.0+cpu",
+      "numpy": "2.2.4",
+      "platform": "Windows-11-10.0.26300-SP0",
+      "rechorus_commit": "c164ec4303cc20ddcfbd1b57de366a481811d1e5",
+      "protocol": "user-macro full ranking; train-only model input; train mask for dev; train+dev mask for test"
+    }
+  },
+  "failures": {}
+}

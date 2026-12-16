@@ -1,0 +1,221 @@
+{
+  "completed": {
+    "extension_target_eps_s0": {
+      "dev": {
+        "Recall@10": 0.002214787390220411,
+        "NDCG@10": 0.004705327487815608,
+        "Recall@20": 0.008543625521117183,
+        "NDCG@20": 0.006919233357820872
+      },
+      "test": {
+        "Recall@10": 0.006751934430089996,
+        "NDCG@10": 0.010023672689854293,
+        "Recall@20": 0.00823138212789538,
+        "NDCG@20": 0.009232067317669734
+      },
+      "selection_metric": "Recall@20",
+      "best_epoch": 20,
+      "epochs_completed": 40,
+      "stop_reason": "early_stopping",
+      "elapsed_seconds": 145.11199979999992,
+      "parameters": 1881535,
+      "training_examples_per_epoch": 6032,
+      "python": "3.13.3",
+      "torch": "2.11.0+cpu",
+      "numpy": "2.2.4",
+      "platform": "Windows-11-10.0.26300-SP0",
+      "rechorus_commit": "c164ec4303cc20ddcfbd1b57de366a481811d1e5",
+      "protocol": "user-macro full ranking; train-only model input; train mask for dev; train+dev mask for test"
+    },
+    "extension_target_x0_s0": {
+      "dev": {
+        "Recall@10": 0.05398293526107234,
+        "NDCG@10": 0.08262916831718387,
+        "Recall@20": 0.10129090165216671,
+        "NDCG@20": 0.08913251047585483
+      },
+      "test": {
+        "Recall@10": 0.07004214965142755,
+        "NDCG@10": 0.08049646310742867,
+        "Recall@20": 0.10601404541225525,
+        "NDCG@20": 0.08716782503436704
+      },
+      "selection_metric": "Recall@20",
+      "best_epoch": 45,
+      "epochs_completed": 65,
+      "stop_reason": "early_stopping",
+      "elapsed_seconds": 235.21117800000002,
+      "parameters": 1881535,
+      "training_examples_per_epoch": 6032,
+      "python": "3.13.3",
+      "torch": "2.11.0+cpu",
+      "numpy": "2.2.4",
+      "platform": "Windows-11-10.0.26300-SP0",
+      "rechorus_commit": "c164ec4303cc20ddcfbd1b57de366a481811d1e5",
+      "protocol": "user-macro full ranking; train-only model input; train mask for dev; train+dev mask for test"
+    },
+    "extension_sampling_importance_s0": {
+      "dev": {
+        "Recall@10": 0.052925550030651865,
+        "NDCG@10": 0.02811953824987338,
+        "Recall@20": 0.07894557591444724,
+        "NDCG@20": 0.03464807463619425
+      },
+      "test": {
+        "Recall@10": 0.035215584769429875,
+        "NDCG@10": 0.018366144587261123,
+        "Recall@20": 0.05456031605476466,
+        "NDCG@20": 0.02323918433656632
+      },
+      "selection_metric": "Recall@20",
+      "best_epoch": 21,
+      "epochs_completed": 21,
+      "stop_reason": "time_budget",
+      "elapsed_seconds": 712.2300992999999,
+      "parameters": 5239923,
+      "training_examples_per_epoch": 14681,
+      "python": "3.13.3",
+      "torch": "2.11.0+cpu",
+      "numpy": "2.2.4",
+      "platform": "Windows-11-10.0.26300-SP0",
+      "rechorus_commit": "c164ec4303cc20ddcfbd1b57de366a481811d1e5",
+      "protocol": "user-macro full ranking; train-only model input; train mask for dev; train+dev mask for test"
+    },
+    "extension_sampling_uniform_s0": {
+      "dev": {
+        "Recall@10": 0.04427491315305497,
+        "NDCG@10": 0.02314815524287144,
+        "Recall@20": 0.07063551529187385,
+        "NDCG@20": 0.029765504806442557
+      },
+      "test": {
+        "Recall@10": 0.03133301546216198,
+        "NDCG@10": 0.016003386203852794,
+        "Recall@20": 0.05013282473945917,
+        "NDCG@20": 0.020735907952178594
+      },
+      "selection_metric": "Recall@20",
+      "best_epoch": 21,
+      "epochs_completed": 21,
+      "stop_reason": "time_budget",
+      "elapsed_seconds": 711.8171644000004,
+      "parameters": 5239923,
+      "training_examples_per_epoch": 14681,
+      "python": "3.13.3",
+      "torch": "2.11.0+cpu",
+      "numpy": "2.2.4",
+      "platform": "Windows-11-10.0.26300-SP0",
+      "rechorus_commit": "c164ec4303cc20ddcfbd1b57de366a481811d1e5",
+      "protocol": "user-macro full ranking; train-only model input; train mask for dev; train+dev mask for test"
+    },
+    "extension_sampling_importance_s1": {
+      "dev": {
+        "Recall@10": 0.054083509297731765,
+        "NDCG@10": 0.029075191285105433,
+        "Recall@20": 0.08221510796267284,
+        "NDCG@20": 0.03616607940423841
+      },
+      "test": {
+        "Recall@10": 0.03732715755057557,
+        "NDCG@10": 0.019897250278756037,
+        "Recall@20": 0.05599073632586336,
+        "NDCG@20": 0.02459671900129669
+      },
+      "selection_metric": "Recall@20",
+      "best_epoch": 25,
+      "epochs_completed": 26,
+      "stop_reason": "time_budget",
+      "elapsed_seconds": 690.3443361,
+      "parameters": 5239923,
+      "training_examples_per_epoch": 14681,
+      "python": "3.13.3",
+      "torch": "2.11.0+cpu",
+      "numpy": "2.2.4",
+      "platform": "Windows-11-10.0.26300-SP0",
+      "rechorus_commit": "c164ec4303cc20ddcfbd1b57de366a481811d1e5",
+      "protocol": "user-macro full ranking; train-only model input; train mask for dev; train+dev mask for test"
+    },
+    "extension_sampling_uniform_s1": {
+      "dev": {
+        "Recall@10": 0.04836182821333697,
+        "NDCG@10": 0.02566277320469406,
+        "Recall@20": 0.07615285062325455,
+        "NDCG@20": 0.03267484895485228
+      },
+      "test": {
+        "Recall@10": 0.03487500851440638,
+        "NDCG@10": 0.01764176293003965,
+        "Recall@20": 0.05374293304270826,
+        "NDCG@20": 0.022423919125223485
+      },
+      "selection_metric": "Recall@20",
+      "best_epoch": 26,
+      "epochs_completed": 26,
+      "stop_reason": "time_budget",
+      "elapsed_seconds": 700.1370543999997,
+      "parameters": 5239923,
+      "training_examples_per_epoch": 14681,
+      "python": "3.13.3",
+      "torch": "2.11.0+cpu",
+      "numpy": "2.2.4",
+      "platform": "Windows-11-10.0.26300-SP0",
+      "rechorus_commit": "c164ec4303cc20ddcfbd1b57de366a481811d1e5",
+      "protocol": "user-macro full ranking; train-only model input; train mask for dev; train+dev mask for test"
+    },
+    "extension_sampling_importance_s2": {
+      "dev": {
+        "Recall@10": 0.05326612628567536,
+        "NDCG@10": 0.028437287708454214,
+        "Recall@20": 0.08310060622573394,
+        "NDCG@20": 0.03593816694580041
+      },
+      "test": {
+        "Recall@10": 0.03616919828349568,
+        "NDCG@10": 0.019141790200164502,
+        "Recall@20": 0.05708058034193856,
+        "NDCG@20": 0.024374882582150637
+      },
+      "selection_metric": "Recall@20",
+      "best_epoch": 22,
+      "epochs_completed": 22,
+      "stop_reason": "time_budget",
+      "elapsed_seconds": 660.6914078,
+      "parameters": 5239923,
+      "training_examples_per_epoch": 14681,
+      "python": "3.13.3",
+      "torch": "2.11.0+cpu",
+      "numpy": "2.2.4",
+      "platform": "Windows-11-10.0.26300-SP0",
+      "rechorus_commit": "c164ec4303cc20ddcfbd1b57de366a481811d1e5",
+      "protocol": "user-macro full ranking; train-only model input; train mask for dev; train+dev mask for test"
+    },
+    "extension_sampling_uniform_s2": {
+      "dev": {
+        "Recall@10": 0.046386485934200666,
+        "NDCG@10": 0.024136888294643315,
+        "Recall@20": 0.07363258633608065,
+        "NDCG@20": 0.031014349844001733
+      },
+      "test": {
+        "Recall@10": 0.03310401198828418,
+        "NDCG@10": 0.016926576859679483,
+        "Recall@20": 0.05224439752060486,
+        "NDCG@20": 0.02172220292466186
+      },
+      "selection_metric": "Recall@20",
+      "best_epoch": 24,
+      "epochs_completed": 24,
+      "stop_reason": "time_budget",
+      "elapsed_seconds": 647.3814517000001,
+      "parameters": 5239923,
+      "training_examples_per_epoch": 14681,
+      "python": "3.13.3",
+      "torch": "2.11.0+cpu",
+      "numpy": "2.2.4",
+      "platform": "Windows-11-10.0.26300-SP0",
+      "rechorus_commit": "c164ec4303cc20ddcfbd1b57de366a481811d1e5",
+      "protocol": "user-macro full ranking; train-only model input; train mask for dev; train+dev mask for test"
+    }
+  },
+  "failures": {}
+}

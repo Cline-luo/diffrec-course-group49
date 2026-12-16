@@ -1,0 +1,39 @@
+INFO:root:Reading data from "C:\Users\<user>\Desktop\机器学习\学期大作业\ReChorus\data", dataset = "Grocery_and_Gourmet_Food" 
+INFO:root:Counting dataset statistics...
+INFO:root:"# user": 14681, "# item": 8713, "# entry": 151254
+INFO:root:Optimizer: Adam
+INFO:root:{'epoch': 1, 'loss': 0.6930042505264282, 'train_seconds': 3.298144600001251}
+INFO:root:{'epoch': 2, 'loss': 0.6927933096885681, 'train_seconds': 1.1820802000002004}
+INFO:root:{'epoch': 3, 'loss': 0.6922909021377563, 'train_seconds': 1.1686076000005414}
+INFO:root:{'epoch': 4, 'loss': 0.6913178563117981, 'train_seconds': 1.082900500001415}
+INFO:root:{'epoch': 5, 'loss': 0.6897250413894653, 'train_seconds': 1.0283366000003298, 'dev': {'Recall@20': 0.053811048293712964, 'NDCG@20': 0.022709605133535864}}
+INFO:root:{'epoch': 6, 'loss': 0.6873587369918823, 'train_seconds': 1.1066706999990856}
+INFO:root:{'epoch': 7, 'loss': 0.6841314435005188, 'train_seconds': 1.0377966999985802}
+INFO:root:{'epoch': 8, 'loss': 0.6798887252807617, 'train_seconds': 1.0667933999975503}
+INFO:root:{'epoch': 9, 'loss': 0.6745569109916687, 'train_seconds': 1.1187940999989223}
+INFO:root:{'epoch': 10, 'loss': 0.6681829690933228, 'train_seconds': 1.1254468000006455, 'dev': {'Recall@20': 0.06184864791226756, 'NDCG@20': 0.025860772319051283}}
+INFO:root:Load model from C:\Users\<user>\Desktop\机器学习\学期大作业\ReChorus\results\round1_Grocery_and_Gourmet_Food_LightGCN_s0\best.pt
+INFO:root:{
+  "dev": {
+    "Recall@10": 0.03930249982971187,
+    "NDCG@10": 0.020198885636552515,
+    "Recall@20": 0.06184864791226756,
+    "NDCG@20": 0.025860772319051283
+  },
+  "test": {
+    "Recall@10": 0.029085212179006878,
+    "NDCG@10": 0.014529663449540476,
+    "Recall@20": 0.04618214018118657,
+    "NDCG@20": 0.018837812965673086
+  },
+  "best_epoch": 10,
+  "elapsed_seconds": 21.500126300001284,
+  "parameters": 1497344,
+  "training_examples_per_epoch": 121892,
+  "python": "3.13.3",
+  "torch": "2.11.0+cpu",
+  "numpy": "2.2.4",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "rechorus_commit": "c164ec4303cc20ddcfbd1b57de366a481811d1e5",
+  "protocol": "user-macro full ranking; train-only model input; train mask for dev; train+dev mask for test"
+}

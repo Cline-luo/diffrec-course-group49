@@ -1,0 +1,43 @@
+INFO:root:Reading data from "C:\Users\<user>\Desktop\机器学习\学期大作业\ReChorus\data", dataset = "MovieLens_1M_TopK" 
+INFO:root:Counting dataset statistics...
+INFO:root:"# user": 6032, "# item": 3125, "# entry": 574197
+INFO:root:Optimizer: Adam
+INFO:root:{'epoch': 1, 'loss': 0.6923180818557739, 'train_seconds': 29.93177579999974}
+INFO:root:{'epoch': 2, 'loss': 0.6808305978775024, 'train_seconds': 25.301411899999948}
+INFO:root:{'epoch': 3, 'loss': 0.6445547342300415, 'train_seconds': 24.3058560999998}
+INFO:root:{'epoch': 4, 'loss': 0.5829570293426514, 'train_seconds': 24.22666709999976}
+INFO:root:{'epoch': 5, 'loss': 0.512068510055542, 'train_seconds': 24.203852300001017, 'dev': {'Recall@20': 0.07372704409428704, 'NDCG@20': 0.07007092790527397}}
+INFO:root:{'epoch': 6, 'loss': 0.45000913739204407, 'train_seconds': 24.74306660000002}
+INFO:root:{'epoch': 7, 'loss': 0.4071195423603058, 'train_seconds': 24.874550399999862}
+INFO:root:{'epoch': 8, 'loss': 0.3796338438987732, 'train_seconds': 24.519381399997656}
+INFO:root:{'epoch': 9, 'loss': 0.3641902208328247, 'train_seconds': 24.648207700000057}
+INFO:root:{'epoch': 10, 'loss': 0.3540046811103821, 'train_seconds': 24.655090800002654, 'dev': {'Recall@20': 0.07312018644439477, 'NDCG@20': 0.06998184586767126}}
+INFO:root:{'epoch': 11, 'loss': 0.3494868874549866, 'train_seconds': 24.503132100002404}
+INFO:root:{'epoch': 12, 'loss': 0.3451719582080841, 'train_seconds': 24.656148300000496, 'dev': {'Recall@20': 0.07246185859712684, 'NDCG@20': 0.06920983797573235}}
+INFO:root:Load model from C:\Users\<user>\Desktop\机器学习\学期大作业\ReChorus\results\round2_MovieLens_1M_TopK_LightGCN_s1\best.pt
+INFO:root:{
+  "dev": {
+    "Recall@10": 0.043837434369604224,
+    "NDCG@10": 0.06732219764105893,
+    "Recall@20": 0.07372704409428704,
+    "NDCG@20": 0.07007092790527397
+  },
+  "test": {
+    "Recall@10": 0.05176690240153458,
+    "NDCG@10": 0.07246286507578531,
+    "Recall@20": 0.0854169626821601,
+    "NDCG@20": 0.07888713812483421
+  },
+  "best_epoch": 5,
+  "epochs_completed": 12,
+  "stop_reason": "time_budget",
+  "elapsed_seconds": 303.1583298000005,
+  "parameters": 586176,
+  "training_examples_per_epoch": 568731,
+  "python": "3.13.3",
+  "torch": "2.11.0+cpu",
+  "numpy": "2.2.4",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "rechorus_commit": "c164ec4303cc20ddcfbd1b57de366a481811d1e5",
+  "protocol": "user-macro full ranking; train-only model input; train mask for dev; train+dev mask for test"
+}

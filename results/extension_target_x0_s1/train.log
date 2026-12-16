@@ -1,0 +1,87 @@
+INFO:root:Reading data from "C:\Users\<user>\Desktop\机器学习\学期大作业\ReChorus\data", dataset = "MovieLens_1M_TopK" 
+INFO:root:Counting dataset statistics...
+INFO:root:"# user": 6032, "# item": 3125, "# entry": 574197
+INFO:root:Optimizer: AdamW
+INFO:root:{'epoch': 1, 'loss': 675.2245970174448, 'train_seconds': 5.472544899999775}
+INFO:root:{'epoch': 2, 'loss': 591.7090807720964, 'train_seconds': 2.513275000000249}
+INFO:root:{'epoch': 3, 'loss': 528.1182521537049, 'train_seconds': 2.4589618999998493}
+INFO:root:{'epoch': 4, 'loss': 498.9008370785411, 'train_seconds': 2.571441799999775}
+INFO:root:{'epoch': 5, 'loss': 481.3238603615429, 'train_seconds': 2.640258499999618, 'dev': {'Recall@20': 0.059483458104843255, 'NDCG@20': 0.06866103517417478}}
+INFO:root:{'epoch': 6, 'loss': 459.20678293186137, 'train_seconds': 2.4759562999997797}
+INFO:root:{'epoch': 7, 'loss': 441.8541749376823, 'train_seconds': 2.2859035999999833}
+INFO:root:{'epoch': 8, 'loss': 431.46236907853057, 'train_seconds': 2.2895249000002877}
+INFO:root:{'epoch': 9, 'loss': 419.7535305602325, 'train_seconds': 2.259669600000052}
+INFO:root:{'epoch': 10, 'loss': 414.0877096267224, 'train_seconds': 2.229432199999792, 'dev': {'Recall@20': 0.07692245971186133, 'NDCG@20': 0.08026912385676006}}
+INFO:root:{'epoch': 11, 'loss': 402.84644033973, 'train_seconds': 2.3139577000001736}
+INFO:root:{'epoch': 12, 'loss': 396.0251394316742, 'train_seconds': 2.308227700000316}
+INFO:root:{'epoch': 13, 'loss': 392.45444816134926, 'train_seconds': 2.2948099999994156}
+INFO:root:{'epoch': 14, 'loss': 387.68844733909094, 'train_seconds': 2.308220899999469}
+INFO:root:{'epoch': 15, 'loss': 381.72837726902327, 'train_seconds': 2.26980309999999, 'dev': {'Recall@20': 0.07489034268336106, 'NDCG@20': 0.0821574078396486}}
+INFO:root:{'epoch': 16, 'loss': 376.3919992642686, 'train_seconds': 2.3903877000002467}
+INFO:root:{'epoch': 17, 'loss': 376.4750744154174, 'train_seconds': 2.286476700000094}
+INFO:root:{'epoch': 18, 'loss': 372.7178093189955, 'train_seconds': 2.237265699999625}
+INFO:root:{'epoch': 19, 'loss': 367.6515242544412, 'train_seconds': 2.291859199999635}
+INFO:root:{'epoch': 20, 'loss': 366.3905743511202, 'train_seconds': 2.336247100000037, 'dev': {'Recall@20': 0.08366066461433862, 'NDCG@20': 0.08822504219776436}}
+INFO:root:{'epoch': 21, 'loss': 362.0355663665482, 'train_seconds': 2.235293300000194}
+INFO:root:{'epoch': 22, 'loss': 357.7581430186426, 'train_seconds': 2.354426300000341}
+INFO:root:{'epoch': 23, 'loss': 356.4124250635604, 'train_seconds': 2.1995059000000765}
+INFO:root:{'epoch': 24, 'loss': 355.0147500441126, 'train_seconds': 2.267834899999798}
+INFO:root:{'epoch': 25, 'loss': 350.02134431573455, 'train_seconds': 2.3136838000000353, 'dev': {'Recall@20': 0.08197763477549606, 'NDCG@20': 0.08718310180053707}}
+INFO:root:{'epoch': 26, 'loss': 349.1341294949998, 'train_seconds': 2.3837149999999383}
+INFO:root:{'epoch': 27, 'loss': 346.03716868409975, 'train_seconds': 2.4520965000001524}
+INFO:root:{'epoch': 28, 'loss': 344.02319692262495, 'train_seconds': 2.3577693999995972}
+INFO:root:{'epoch': 29, 'loss': 343.83529681444105, 'train_seconds': 2.6157358000000386}
+INFO:root:{'epoch': 30, 'loss': 341.38510570274155, 'train_seconds': 2.5000700999999026, 'dev': {'Recall@20': 0.0917540544665115, 'NDCG@20': 0.08944935415842128}}
+INFO:root:{'epoch': 31, 'loss': 337.67456435150604, 'train_seconds': 2.425694300000032}
+INFO:root:{'epoch': 32, 'loss': 338.6825051527048, 'train_seconds': 2.417253999999957}
+INFO:root:{'epoch': 33, 'loss': 334.28388559060176, 'train_seconds': 2.4037431999995533}
+INFO:root:{'epoch': 34, 'loss': 333.78833471254376, 'train_seconds': 2.452641699999731}
+INFO:root:{'epoch': 35, 'loss': 328.45068073325774, 'train_seconds': 2.468337100000099, 'dev': {'Recall@20': 0.0953906697766198, 'NDCG@20': 0.08895585396595718}}
+INFO:root:{'epoch': 36, 'loss': 332.8071223347154, 'train_seconds': 2.3973986999999397}
+INFO:root:{'epoch': 37, 'loss': 329.1517574504441, 'train_seconds': 2.515540399999736}
+INFO:root:{'epoch': 38, 'loss': 329.58807299058026, 'train_seconds': 2.3980032999998}
+INFO:root:{'epoch': 39, 'loss': 324.66325198131176, 'train_seconds': 2.6369313000004695}
+INFO:root:{'epoch': 40, 'loss': 323.4589417712012, 'train_seconds': 2.5973266000000876, 'dev': {'Recall@20': 0.0895039755841253, 'NDCG@20': 0.08766869386078358}}
+INFO:root:{'epoch': 41, 'loss': 323.1027746025332, 'train_seconds': 2.3739223999991736}
+INFO:root:{'epoch': 42, 'loss': 323.11674200277827, 'train_seconds': 2.0046111999999994}
+INFO:root:{'epoch': 43, 'loss': 318.2665766467555, 'train_seconds': 2.339582700000392}
+INFO:root:{'epoch': 44, 'loss': 320.3604623217596, 'train_seconds': 2.2804681000006894}
+INFO:root:{'epoch': 45, 'loss': 318.26407697270344, 'train_seconds': 2.3945825999999215, 'dev': {'Recall@20': 0.09378823324793603, 'NDCG@20': 0.09023489610303913}}
+INFO:root:{'epoch': 46, 'loss': 316.5441799044833, 'train_seconds': 2.477395599999909}
+INFO:root:{'epoch': 47, 'loss': 316.9160197271244, 'train_seconds': 2.571739200000593}
+INFO:root:{'epoch': 48, 'loss': 314.1877725774929, 'train_seconds': 2.414184000000205}
+INFO:root:{'epoch': 49, 'loss': 313.5536798677417, 'train_seconds': 2.489789700000074}
+INFO:root:{'epoch': 50, 'loss': 312.91072774037684, 'train_seconds': 2.2142412999992303, 'dev': {'Recall@20': 0.08833513069549757, 'NDCG@20': 0.08762840283293426}}
+INFO:root:{'epoch': 51, 'loss': 311.10974333100495, 'train_seconds': 2.25675450000017}
+INFO:root:{'epoch': 52, 'loss': 310.0994144728572, 'train_seconds': 2.233892599999308}
+INFO:root:{'epoch': 53, 'loss': 309.14288500071865, 'train_seconds': 2.31345760000022}
+INFO:root:{'epoch': 54, 'loss': 308.7066813857616, 'train_seconds': 2.811837299999752}
+INFO:root:{'epoch': 55, 'loss': 307.52407062457974, 'train_seconds': 4.1327336000003925, 'dev': {'Recall@20': 0.0869355391537558, 'NDCG@20': 0.08699542276573086}}
+INFO:root:Load model from C:\Users\<user>\Desktop\机器学习\学期大作业\ReChorus\results\extension_target_x0_s1\best.pt
+INFO:root:{
+  "dev": {
+    "Recall@10": 0.05405456257240173,
+    "NDCG@10": 0.08396439744717335,
+    "Recall@20": 0.0953906697766198,
+    "NDCG@20": 0.08895585396595718
+  },
+  "test": {
+    "Recall@10": 0.07008320754829989,
+    "NDCG@10": 0.08414504768447707,
+    "Recall@20": 0.10499157672468525,
+    "NDCG@20": 0.09036604479550063
+  },
+  "selection_metric": "Recall@20",
+  "best_epoch": 35,
+  "epochs_completed": 55,
+  "stop_reason": "early_stopping",
+  "elapsed_seconds": 137.88777459999983,
+  "parameters": 1881535,
+  "training_examples_per_epoch": 6032,
+  "python": "3.13.3",
+  "torch": "2.11.0+cpu",
+  "numpy": "2.2.4",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "rechorus_commit": "c164ec4303cc20ddcfbd1b57de366a481811d1e5",
+  "protocol": "user-macro full ranking; train-only model input; train mask for dev; train+dev mask for test"
+}

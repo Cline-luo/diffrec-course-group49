@@ -1,0 +1,330 @@
+{
+  "completed": {
+    "round2_MovieLens_1M_TopK_BPRMF_s0": {
+      "best_epoch": 25,
+      "epochs_completed": 26,
+      "stop_reason": "time_budget",
+      "elapsed_seconds": 303.48370670000077,
+      "dev": {
+        "Recall@10": 0.0576415687017521,
+        "NDCG@10": 0.09235499059162892,
+        "Recall@20": 0.09838590751821821,
+        "NDCG@20": 0.09353700432866748
+      },
+      "test": {
+        "Recall@10": 0.07421782106604799,
+        "NDCG@10": 0.0893943302005975,
+        "Recall@20": 0.10730469514441969,
+        "NDCG@20": 0.09489848890358926
+      }
+    },
+    "round2_MovieLens_1M_TopK_LightGCN_s0": {
+      "best_epoch": 10,
+      "epochs_completed": 12,
+      "stop_reason": "time_budget",
+      "elapsed_seconds": 307.4992394000001,
+      "dev": {
+        "Recall@10": 0.04267235323612283,
+        "NDCG@10": 0.06710034000270863,
+        "Recall@20": 0.07350421102196775,
+        "NDCG@20": 0.07029232191085517
+      },
+      "test": {
+        "Recall@10": 0.050802386831459816,
+        "NDCG@10": 0.07111107775405828,
+        "Recall@20": 0.08541546752734121,
+        "NDCG@20": 0.07917195050317362
+      }
+    },
+    "round2_MovieLens_1M_TopK_DiffRec_s0": {
+      "best_epoch": 50,
+      "epochs_completed": 70,
+      "stop_reason": "early_stopping",
+      "elapsed_seconds": 155.9271872999998,
+      "dev": {
+        "Recall@10": 0.0474705141599973,
+        "NDCG@10": 0.08232859717588116,
+        "Recall@20": 0.08972254209402607,
+        "NDCG@20": 0.08759847086407746
+      },
+      "test": {
+        "Recall@10": 0.06151949564502852,
+        "NDCG@10": 0.08093470901681545,
+        "Recall@20": 0.10505190795719652,
+        "NDCG@20": 0.08889565458743573
+      }
+    },
+    "round2_MovieLens_1M_TopK_BPRMF_s1": {
+      "best_epoch": 25,
+      "epochs_completed": 27,
+      "stop_reason": "time_budget",
+      "elapsed_seconds": 302.9552307999984,
+      "dev": {
+        "Recall@10": 0.06334064696327399,
+        "NDCG@10": 0.09521026676050626,
+        "Recall@20": 0.09463521285495885,
+        "NDCG@20": 0.09664579228336041
+      },
+      "test": {
+        "Recall@10": 0.07072102637220641,
+        "NDCG@10": 0.09082022918432504,
+        "Recall@20": 0.10393730075676381,
+        "NDCG@20": 0.09620602778452797
+      }
+    },
+    "round2_MovieLens_1M_TopK_LightGCN_s1": {
+      "best_epoch": 5,
+      "epochs_completed": 12,
+      "stop_reason": "time_budget",
+      "elapsed_seconds": 303.1583298000005,
+      "dev": {
+        "Recall@10": 0.043837434369604224,
+        "NDCG@10": 0.06732219764105893,
+        "Recall@20": 0.07372704409428704,
+        "NDCG@20": 0.07007092790527397
+      },
+      "test": {
+        "Recall@10": 0.05176690240153458,
+        "NDCG@10": 0.07246286507578531,
+        "Recall@20": 0.0854169626821601,
+        "NDCG@20": 0.07888713812483421
+      }
+    },
+    "round2_MovieLens_1M_TopK_BPRMF_s2": {
+      "best_epoch": 25,
+      "epochs_completed": 29,
+      "stop_reason": "time_budget",
+      "elapsed_seconds": 306.05645450000156,
+      "dev": {
+        "Recall@10": 0.059471730595587816,
+        "NDCG@10": 0.09277364099487928,
+        "Recall@20": 0.09390956690821432,
+        "NDCG@20": 0.09411939037608993
+      },
+      "test": {
+        "Recall@10": 0.07009442647563818,
+        "NDCG@10": 0.085006693243928,
+        "Recall@20": 0.10646448918197614,
+        "NDCG@20": 0.09277894482742893
+      }
+    },
+    "round2_MovieLens_1M_TopK_DiffRec_s1": {
+      "best_epoch": 45,
+      "epochs_completed": 65,
+      "stop_reason": "early_stopping",
+      "elapsed_seconds": 157.96332569999868,
+      "dev": {
+        "Recall@10": 0.046818171515678,
+        "NDCG@10": 0.08126047909627239,
+        "Recall@20": 0.09303493554441282,
+        "NDCG@20": 0.08942147764230331
+      },
+      "test": {
+        "Recall@10": 0.0683690675608602,
+        "NDCG@10": 0.08523528218026971,
+        "Recall@20": 0.10752956531198306,
+        "NDCG@20": 0.09159053149768266
+      }
+    },
+    "round2_MovieLens_1M_TopK_LightGCN_s2": {
+      "best_epoch": 5,
+      "epochs_completed": 13,
+      "stop_reason": "time_budget",
+      "elapsed_seconds": 307.9219499999999,
+      "dev": {
+        "Recall@10": 0.043897720802504224,
+        "NDCG@10": 0.06795273097234228,
+        "Recall@20": 0.07509924526834084,
+        "NDCG@20": 0.07154755512590842
+      },
+      "test": {
+        "Recall@10": 0.05132209569450151,
+        "NDCG@10": 0.07183403103383695,
+        "Recall@20": 0.08799829019841734,
+        "NDCG@20": 0.0799497611855421
+      }
+    },
+    "round2_MovieLens_1M_TopK_DiffRec_s2": {
+      "best_epoch": 40,
+      "epochs_completed": 60,
+      "stop_reason": "early_stopping",
+      "elapsed_seconds": 146.7367406000012,
+      "dev": {
+        "Recall@10": 0.04901494071030084,
+        "NDCG@10": 0.08693449622666045,
+        "Recall@20": 0.08576495685786865,
+        "NDCG@20": 0.09217760372287617
+      },
+      "test": {
+        "Recall@10": 0.07631060503620253,
+        "NDCG@10": 0.08431202298219376,
+        "Recall@20": 0.10869951511317105,
+        "NDCG@20": 0.08980719237227877
+      }
+    },
+    "round2_Grocery_and_Gourmet_Food_LightGCN_s0": {
+      "best_epoch": 99,
+      "epochs_completed": 99,
+      "stop_reason": "time_budget",
+      "elapsed_seconds": 313.7201935000012,
+      "dev": {
+        "Recall@10": 0.05026905524146857,
+        "NDCG@10": 0.024689352776190773,
+        "Recall@20": 0.08146584020162115,
+        "NDCG@20": 0.03249418383620755
+      },
+      "test": {
+        "Recall@10": 0.040869150602819974,
+        "NDCG@10": 0.01979005560037098,
+        "Recall@20": 0.06321095293236155,
+        "NDCG@20": 0.025391526183138176
+      }
+    },
+    "round2_Grocery_and_Gourmet_Food_BPRMF_s0": {
+      "best_epoch": 90,
+      "epochs_completed": 94,
+      "stop_reason": "time_budget",
+      "elapsed_seconds": 313.0489708999994,
+      "dev": {
+        "Recall@10": 0.05449220080375996,
+        "NDCG@10": 0.029650587581500534,
+        "Recall@20": 0.08323683672774335,
+        "NDCG@20": 0.03690500581201982
+      },
+      "test": {
+        "Recall@10": 0.04243580137592807,
+        "NDCG@10": 0.022795877979702398,
+        "Recall@20": 0.06130372590422996,
+        "NDCG@20": 0.02754134108752901
+      }
+    },
+    "round2_Grocery_and_Gourmet_Food_BPRMF_s1": {
+      "best_epoch": 70,
+      "epochs_completed": 90,
+      "stop_reason": "early_stopping",
+      "elapsed_seconds": 219.29916649999723,
+      "dev": {
+        "Recall@10": 0.05462843130576936,
+        "NDCG@10": 0.027976184410754026,
+        "Recall@20": 0.08439479599482325,
+        "NDCG@20": 0.03546741278215746
+      },
+      "test": {
+        "Recall@10": 0.04039234384578707,
+        "NDCG@10": 0.02116743034747117,
+        "Recall@20": 0.06184864791226756,
+        "NDCG@20": 0.026566034639170337
+      }
+    },
+    "round2_Grocery_and_Gourmet_Food_DiffRec_s0": {
+      "best_epoch": 28,
+      "epochs_completed": 28,
+      "stop_reason": "time_budget",
+      "elapsed_seconds": 320.79785059999995,
+      "dev": {
+        "Recall@10": 0.04604590967917717,
+        "NDCG@10": 0.02389207777369181,
+        "Recall@20": 0.07220216606498195,
+        "NDCG@20": 0.030452035656593955
+      },
+      "test": {
+        "Recall@10": 0.03426197125536408,
+        "NDCG@10": 0.017062559545447102,
+        "Recall@20": 0.052653089026633064,
+        "NDCG@20": 0.021707219253726595
+      }
+    },
+    "round2_Grocery_and_Gourmet_Food_DiffRec_s1": {
+      "best_epoch": 40,
+      "epochs_completed": 41,
+      "stop_reason": "time_budget",
+      "elapsed_seconds": 316.623296400001,
+      "dev": {
+        "Recall@10": 0.05006470948845446,
+        "NDCG@10": 0.026369973693136494,
+        "Recall@20": 0.07806007765138614,
+        "NDCG@20": 0.033409695862099825
+      },
+      "test": {
+        "Recall@10": 0.034943123765411074,
+        "NDCG@10": 0.018502261730944637,
+        "Recall@20": 0.053947278795722364,
+        "NDCG@20": 0.02328919953663614
+      }
+    },
+    "round2_Grocery_and_Gourmet_Food_LightGCN_s1": {
+      "best_epoch": 10,
+      "epochs_completed": 30,
+      "stop_reason": "early_stopping",
+      "elapsed_seconds": 64.25231849999909,
+      "dev": {
+        "Recall@10": 0.04120972685784347,
+        "NDCG@10": 0.020781914391081513,
+        "Recall@20": 0.06641236972958245,
+        "NDCG@20": 0.02709141787878257
+      },
+      "test": {
+        "Recall@10": 0.03269532048225598,
+        "NDCG@10": 0.0164868961809624,
+        "Recall@20": 0.04924732647639807,
+        "NDCG@20": 0.02068139079846618
+      }
+    },
+    "round2_Grocery_and_Gourmet_Food_BPRMF_s2": {
+      "best_epoch": 75,
+      "epochs_completed": 95,
+      "stop_reason": "early_stopping",
+      "elapsed_seconds": 208.76939439999842,
+      "dev": {
+        "Recall@10": 0.05687623458892446,
+        "NDCG@10": 0.02985010357412636,
+        "Recall@20": 0.08582521626592193,
+        "NDCG@20": 0.03710585894811057
+      },
+      "test": {
+        "Recall@10": 0.03991553708875417,
+        "NDCG@10": 0.020925021406471424,
+        "Recall@20": 0.06198487841427695,
+        "NDCG@20": 0.026439226444878623
+      }
+    },
+    "round2_Grocery_and_Gourmet_Food_DiffRec_s2": {
+      "best_epoch": 47,
+      "epochs_completed": 47,
+      "stop_reason": "time_budget",
+      "elapsed_seconds": 342.1272124999996,
+      "dev": {
+        "Recall@10": 0.049724133233430966,
+        "NDCG@10": 0.02634240722710156,
+        "Recall@20": 0.07765138614535795,
+        "NDCG@20": 0.033367702250061186
+      },
+      "test": {
+        "Recall@10": 0.03426197125536408,
+        "NDCG@10": 0.018011791159102515,
+        "Recall@20": 0.05244874327361896,
+        "NDCG@20": 0.022565349801178428
+      }
+    },
+    "round2_Grocery_and_Gourmet_Food_LightGCN_s2": {
+      "best_epoch": 100,
+      "epochs_completed": 100,
+      "stop_reason": "epoch_limit",
+      "elapsed_seconds": 154.18252370000118,
+      "dev": {
+        "Recall@10": 0.050882092500510866,
+        "NDCG@10": 0.02506330186730419,
+        "Recall@20": 0.08160207070363054,
+        "NDCG@20": 0.0327058160559311
+      },
+      "test": {
+        "Recall@10": 0.03930249982971187,
+        "NDCG@10": 0.01927926483974552,
+        "Recall@20": 0.06375587494039915,
+        "NDCG@20": 0.02543535736085689
+      }
+    }
+  },
+  "failures": {},
+  "remaining": 0
+}

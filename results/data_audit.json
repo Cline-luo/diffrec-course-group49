@@ -1,0 +1,52 @@
+{
+  "Grocery_and_Gourmet_Food": {
+    "train": {
+      "rows": 121892,
+      "users": 14681,
+      "items": 8687,
+      "duplicate_pairs": 0
+    },
+    "dev": {
+      "rows": 14681,
+      "users": 14681,
+      "items": 5443,
+      "duplicate_pairs": 0
+    },
+    "test": {
+      "rows": 14681,
+      "users": 14681,
+      "items": 5230,
+      "duplicate_pairs": 0
+    },
+    "pair_overlaps": {
+      "train_dev": 0,
+      "train_test": 0,
+      "dev_test": 0
+    }
+  },
+  "MovieLens_1M_TopK": {
+    "train": {
+      "rows": 568731,
+      "users": 6032,
+      "items": 3125,
+      "duplicate_pairs": 0
+    },
+    "dev": {
+      "rows": 2589,
+      "users": 217,
+      "items": 1200,
+      "duplicate_pairs": 0
+    },
+    "test": {
+      "rows": 2877,
+      "users": 226,
+      "items": 1260,
+      "duplicate_pairs": 0
+    },
+    "pair_overlaps": {
+      "train_dev": 0,
+      "train_test": 0,
+      "dev_test": 0
+    }
+  }
+}

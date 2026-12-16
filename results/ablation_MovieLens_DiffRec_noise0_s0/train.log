@@ -1,0 +1,39 @@
+INFO:root:Reading data from "C:\Users\<user>\Desktop\机器学习\学期大作业\ReChorus\data", dataset = "MovieLens_1M_TopK" 
+INFO:root:Counting dataset statistics...
+INFO:root:"# user": 6032, "# item": 3125, "# entry": 574197
+INFO:root:Optimizer: AdamW
+INFO:root:{'epoch': 1, 'loss': 0.03320868359608627, 'train_seconds': 2.5140305000022636}
+INFO:root:{'epoch': 2, 'loss': 0.031145843866895034, 'train_seconds': 0.5998548000025039}
+INFO:root:{'epoch': 3, 'loss': 0.028649653131134167, 'train_seconds': 0.5567340999987209}
+INFO:root:{'epoch': 4, 'loss': 0.026588528037138584, 'train_seconds': 0.5521317999991879}
+INFO:root:{'epoch': 5, 'loss': 0.025908838088216608, 'train_seconds': 0.5933274000017263, 'dev': {'Recall@20': 0.07037434324648119, 'NDCG@20': 0.06345757441323308}}
+INFO:root:{'epoch': 6, 'loss': 0.02554025775232849, 'train_seconds': 0.6207171999994898}
+INFO:root:{'epoch': 7, 'loss': 0.02509138863958728, 'train_seconds': 0.6162514999996347}
+INFO:root:{'epoch': 8, 'loss': 0.025044924122703083, 'train_seconds': 0.634184099999402}
+INFO:root:{'epoch': 9, 'loss': 0.02512605358651676, 'train_seconds': 0.6288843000002089}
+INFO:root:{'epoch': 10, 'loss': 0.024784393859452095, 'train_seconds': 0.6392859000006865, 'dev': {'Recall@20': 0.0732817927005683, 'NDCG@20': 0.07032925332774105}}
+INFO:root:Load model from C:\Users\<user>\Desktop\机器学习\学期大作业\ReChorus\results\ablation_MovieLens_DiffRec_noise0_s0\best.pt
+INFO:root:{
+  "dev": {
+    "Recall@10": 0.03759326958131776,
+    "NDCG@10": 0.06710136491471996,
+    "Recall@20": 0.0732817927005683,
+    "NDCG@20": 0.07032925332774105
+  },
+  "test": {
+    "Recall@10": 0.05104570075641223,
+    "NDCG@10": 0.06913898003004851,
+    "Recall@20": 0.09101714717683937,
+    "NDCG@20": 0.07683081391421748
+  },
+  "best_epoch": 10,
+  "elapsed_seconds": 8.140602800001943,
+  "parameters": 403939,
+  "training_examples_per_epoch": 6032,
+  "python": "3.13.3",
+  "torch": "2.11.0+cpu",
+  "numpy": "2.2.4",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "rechorus_commit": "c164ec4303cc20ddcfbd1b57de366a481811d1e5",
+  "protocol": "user-macro full ranking; train-only model input; train mask for dev; train+dev mask for test"
+}

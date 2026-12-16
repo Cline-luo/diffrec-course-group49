@@ -1,0 +1,6 @@
+{
+  "historical_x0_test_metrics_identical": true,
+  "historical_x0_dev_metrics_identical": true,
+  "best_epoch_identical": true,
+  "legacy_checkpoint_strict_load": "all keys matched; finite inference on two users"
+}

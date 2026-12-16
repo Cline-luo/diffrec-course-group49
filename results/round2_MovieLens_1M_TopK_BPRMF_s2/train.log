@@ -1,0 +1,60 @@
+INFO:root:Reading data from "C:\Users\<user>\Desktop\机器学习\学期大作业\ReChorus\data", dataset = "MovieLens_1M_TopK" 
+INFO:root:Counting dataset statistics...
+INFO:root:"# user": 6032, "# item": 3125, "# entry": 574197
+INFO:root:Optimizer: Adam
+INFO:root:{'epoch': 1, 'loss': 0.578973114490509, 'train_seconds': 15.51190829999905}
+INFO:root:{'epoch': 2, 'loss': 0.3425450623035431, 'train_seconds': 10.89016840000113}
+INFO:root:{'epoch': 3, 'loss': 0.3162029981613159, 'train_seconds': 11.266424299999926}
+INFO:root:{'epoch': 4, 'loss': 0.29860642552375793, 'train_seconds': 11.663634000000457}
+INFO:root:{'epoch': 5, 'loss': 0.28271570801734924, 'train_seconds': 11.512890199999674, 'dev': {'Recall@20': 0.076432575091902, 'NDCG@20': 0.0746816519520077}}
+INFO:root:{'epoch': 6, 'loss': 0.2706226408481598, 'train_seconds': 11.5663166000013}
+INFO:root:{'epoch': 7, 'loss': 0.2584705054759979, 'train_seconds': 11.550517900002887}
+INFO:root:{'epoch': 8, 'loss': 0.24774619936943054, 'train_seconds': 11.34267429999818}
+INFO:root:{'epoch': 9, 'loss': 0.23806104063987732, 'train_seconds': 12.172774999999092}
+INFO:root:{'epoch': 10, 'loss': 0.2288195937871933, 'train_seconds': 12.058775000001333, 'dev': {'Recall@20': 0.09206568080277182, 'NDCG@20': 0.08827013303531539}}
+INFO:root:{'epoch': 11, 'loss': 0.22055476903915405, 'train_seconds': 11.602395799996884}
+INFO:root:{'epoch': 12, 'loss': 0.21431422233581543, 'train_seconds': 11.66339119999975}
+INFO:root:{'epoch': 13, 'loss': 0.20921212434768677, 'train_seconds': 12.867437900000368}
+INFO:root:{'epoch': 14, 'loss': 0.204246386885643, 'train_seconds': 11.39549260000058}
+INFO:root:{'epoch': 15, 'loss': 0.19808240234851837, 'train_seconds': 11.411073299997952, 'dev': {'Recall@20': 0.08692712016283284, 'NDCG@20': 0.09087194956864948}}
+INFO:root:{'epoch': 16, 'loss': 0.19382363557815552, 'train_seconds': 11.567232200002763}
+INFO:root:{'epoch': 17, 'loss': 0.19056202471256256, 'train_seconds': 4.631947999998374}
+INFO:root:{'epoch': 18, 'loss': 0.18692579865455627, 'train_seconds': 3.78802590000123}
+INFO:root:{'epoch': 19, 'loss': 0.18282465636730194, 'train_seconds': 4.023959699999978}
+INFO:root:{'epoch': 20, 'loss': 0.18021366000175476, 'train_seconds': 3.8885211999986495, 'dev': {'Recall@20': 0.08881881729029631, 'NDCG@20': 0.08774837919839751}}
+INFO:root:{'epoch': 21, 'loss': 0.17653128504753113, 'train_seconds': 7.083840500003134}
+INFO:root:{'epoch': 22, 'loss': 0.17379963397979736, 'train_seconds': 11.367597899999964}
+INFO:root:{'epoch': 23, 'loss': 0.17077293992042542, 'train_seconds': 11.621471899998141}
+INFO:root:{'epoch': 24, 'loss': 0.16826707124710083, 'train_seconds': 11.735039200000756}
+INFO:root:{'epoch': 25, 'loss': 0.16640488803386688, 'train_seconds': 11.662609299997712, 'dev': {'Recall@20': 0.09390956690821432, 'NDCG@20': 0.09411939037608993}}
+INFO:root:{'epoch': 26, 'loss': 0.16336818039417267, 'train_seconds': 11.368642499997804}
+INFO:root:{'epoch': 27, 'loss': 0.16099141538143158, 'train_seconds': 11.421791999997367}
+INFO:root:{'epoch': 28, 'loss': 0.15828290581703186, 'train_seconds': 11.142045800002961}
+INFO:root:{'epoch': 29, 'loss': 0.15700781345367432, 'train_seconds': 11.574876099999528, 'dev': {'Recall@20': 0.08832170807506554, 'NDCG@20': 0.09008840800624984}}
+INFO:root:Load model from C:\Users\<user>\Desktop\机器学习\学期大作业\ReChorus\results\round2_MovieLens_1M_TopK_BPRMF_s2\best.pt
+INFO:root:{
+  "dev": {
+    "Recall@10": 0.059471730595587816,
+    "NDCG@10": 0.09277364099487928,
+    "Recall@20": 0.09390956690821432,
+    "NDCG@20": 0.09411939037608993
+  },
+  "test": {
+    "Recall@10": 0.07009442647563818,
+    "NDCG@10": 0.085006693243928,
+    "Recall@20": 0.10646448918197614,
+    "NDCG@20": 0.09277894482742893
+  },
+  "best_epoch": 25,
+  "epochs_completed": 29,
+  "stop_reason": "time_budget",
+  "elapsed_seconds": 306.05645450000156,
+  "parameters": 586176,
+  "training_examples_per_epoch": 568731,
+  "python": "3.13.3",
+  "torch": "2.11.0+cpu",
+  "numpy": "2.2.4",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "rechorus_commit": "c164ec4303cc20ddcfbd1b57de366a481811d1e5",
+  "protocol": "user-macro full ranking; train-only model input; train mask for dev; train+dev mask for test"
+}

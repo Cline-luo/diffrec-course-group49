@@ -1,0 +1,10 @@
+# Validated on Python 3.13.3 / Windows CPU. Separate from upstream pins.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.11.0+cpu
+numpy==2.2.4
+pandas==2.2.3
+scipy==1.16.2
+scikit-learn==1.7.2
+tqdm==4.65.0
+PyYAML==6.0.2
+matplotlib==3.10.1

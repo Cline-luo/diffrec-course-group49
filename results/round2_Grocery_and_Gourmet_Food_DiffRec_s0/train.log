@@ -1,0 +1,59 @@
+INFO:root:Reading data from "C:\Users\<user>\Desktop\机器学习\学期大作业\ReChorus\data", dataset = "Grocery_and_Gourmet_Food" 
+INFO:root:Counting dataset statistics...
+INFO:root:"# user": 14681, "# item": 8713, "# entry": 151254
+INFO:root:Optimizer: AdamW
+INFO:root:{'epoch': 1, 'loss': 16.315365071573623, 'train_seconds': 14.408305400000245}
+INFO:root:{'epoch': 2, 'loss': 15.908864022149226, 'train_seconds': 10.12807139999859}
+INFO:root:{'epoch': 3, 'loss': 15.813308183332962, 'train_seconds': 9.399676299999555}
+INFO:root:{'epoch': 4, 'loss': 15.43042253797486, 'train_seconds': 10.677629400001024}
+INFO:root:{'epoch': 5, 'loss': 15.336047467585592, 'train_seconds': 10.601191699999617, 'dev': {'Recall@20': 0.03473877801239698, 'NDCG@20': 0.013436248676859934}}
+INFO:root:{'epoch': 6, 'loss': 15.16281088846695, 'train_seconds': 8.171624400001747}
+INFO:root:{'epoch': 7, 'loss': 15.105690654890774, 'train_seconds': 7.110401699999784}
+INFO:root:{'epoch': 8, 'loss': 15.009060602278977, 'train_seconds': 7.824848599997495}
+INFO:root:{'epoch': 9, 'loss': 14.93588012859164, 'train_seconds': 9.387525400001323}
+INFO:root:{'epoch': 10, 'loss': 14.677036482641448, 'train_seconds': 10.214667200001713, 'dev': {'Recall@20': 0.05244874327361896, 'NDCG@20': 0.020677552042208454}}
+INFO:root:{'epoch': 11, 'loss': 14.792005963741953, 'train_seconds': 9.614028200001485}
+INFO:root:{'epoch': 12, 'loss': 14.727395496180746, 'train_seconds': 9.585877399997116}
+INFO:root:{'epoch': 13, 'loss': 14.778051863677296, 'train_seconds': 9.945125199999893}
+INFO:root:{'epoch': 14, 'loss': 14.707361409042594, 'train_seconds': 11.018712299999606}
+INFO:root:{'epoch': 15, 'loss': 14.527389859817147, 'train_seconds': 11.283961699999054, 'dev': {'Recall@20': 0.060077651386145355, 'NDCG@20': 0.023756055478803717}}
+INFO:root:{'epoch': 16, 'loss': 14.499396755466755, 'train_seconds': 10.753710400000273}
+INFO:root:{'epoch': 17, 'loss': 14.619174369416776, 'train_seconds': 10.211875799999689}
+INFO:root:{'epoch': 18, 'loss': 14.499528240229711, 'train_seconds': 9.922913200000039}
+INFO:root:{'epoch': 19, 'loss': 14.407631869383614, 'train_seconds': 8.53131779999967}
+INFO:root:{'epoch': 20, 'loss': 14.373012240151956, 'train_seconds': 9.036929000001692, 'dev': {'Recall@20': 0.06613990872556365, 'NDCG@20': 0.027160015187904275}}
+INFO:root:{'epoch': 21, 'loss': 14.425346011385459, 'train_seconds': 10.239546800003154}
+INFO:root:{'epoch': 22, 'loss': 14.308599370945728, 'train_seconds': 8.786599399998522}
+INFO:root:{'epoch': 23, 'loss': 14.292545028646366, 'train_seconds': 5.8478709000009985}
+INFO:root:{'epoch': 24, 'loss': 14.252906267843818, 'train_seconds': 6.751448299997719}
+INFO:root:{'epoch': 25, 'loss': 14.038245127012795, 'train_seconds': 5.735952300001372, 'dev': {'Recall@20': 0.07124855255091615, 'NDCG@20': 0.02976957473870919}}
+INFO:root:{'epoch': 26, 'loss': 14.19279850040477, 'train_seconds': 6.236987500000396}
+INFO:root:{'epoch': 27, 'loss': 14.260085973748673, 'train_seconds': 6.364029299998947}
+INFO:root:{'epoch': 28, 'loss': 14.071893690344186, 'train_seconds': 5.928594900000462, 'dev': {'Recall@20': 0.07220216606498195, 'NDCG@20': 0.030452035656593955}}
+INFO:root:Load model from C:\Users\<user>\Desktop\机器学习\学期大作业\ReChorus\results\round2_Grocery_and_Gourmet_Food_DiffRec_s0\best.pt
+INFO:root:{
+  "dev": {
+    "Recall@10": 0.04604590967917717,
+    "NDCG@10": 0.02389207777369181,
+    "Recall@20": 0.07220216606498195,
+    "NDCG@20": 0.030452035656593955
+  },
+  "test": {
+    "Recall@10": 0.03426197125536408,
+    "NDCG@10": 0.017062559545447102,
+    "Recall@20": 0.052653089026633064,
+    "NDCG@20": 0.021707219253726595
+  },
+  "best_epoch": 28,
+  "epochs_completed": 28,
+  "stop_reason": "time_budget",
+  "elapsed_seconds": 320.79785059999995,
+  "parameters": 1124791,
+  "training_examples_per_epoch": 14681,
+  "python": "3.13.3",
+  "torch": "2.11.0+cpu",
+  "numpy": "2.2.4",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "rechorus_commit": "c164ec4303cc20ddcfbd1b57de366a481811d1e5",
+  "protocol": "user-macro full ranking; train-only model input; train mask for dev; train+dev mask for test"
+}

@@ -1,0 +1,54 @@
+INFO:root:Reading data from "C:\Users\<user>\Desktop\机器学习\学期大作业\ReChorus\data", dataset = "Grocery_and_Gourmet_Food" 
+INFO:root:Counting dataset statistics...
+INFO:root:"# user": 14681, "# item": 8713, "# entry": 151254
+INFO:root:Optimizer: AdamW
+INFO:root:{'epoch': 1, 'loss': 18.678508308220298, 'train_seconds': 32.062252400000034}
+INFO:root:{'epoch': 2, 'loss': 17.391541337593015, 'train_seconds': 24.600714799999878}
+INFO:root:{'epoch': 3, 'loss': 16.449841654565457, 'train_seconds': 24.607304099999965}
+INFO:root:{'epoch': 4, 'loss': 15.924183966266963, 'train_seconds': 24.69543109999995}
+INFO:root:{'epoch': 5, 'loss': 15.56343465138423, 'train_seconds': 26.7735203000002, 'dev': {'Recall@20': 0.04774879095429466, 'NDCG@20': 0.01828261540022846}}
+INFO:root:{'epoch': 6, 'loss': 15.379752284602143, 'train_seconds': 23.774925800000346}
+INFO:root:{'epoch': 7, 'loss': 14.920765336434192, 'train_seconds': 26.046690499999386}
+INFO:root:{'epoch': 8, 'loss': 14.816030758838604, 'train_seconds': 23.85609679999925}
+INFO:root:{'epoch': 9, 'loss': 14.592989114752319, 'train_seconds': 23.56230719999985}
+INFO:root:{'epoch': 10, 'loss': 14.43197151106051, 'train_seconds': 25.31844160000037, 'dev': {'Recall@20': 0.06300660717934746, 'NDCG@20': 0.024713514497870192}}
+INFO:root:{'epoch': 11, 'loss': 14.341259905743865, 'train_seconds': 25.42199309999978}
+INFO:root:{'epoch': 12, 'loss': 14.137418060320282, 'train_seconds': 24.31140719999985}
+INFO:root:{'epoch': 13, 'loss': 13.976195891527677, 'train_seconds': 23.322013199999674}
+INFO:root:{'epoch': 14, 'loss': 13.869252927885864, 'train_seconds': 24.158916000000318}
+INFO:root:{'epoch': 15, 'loss': 13.720350647399869, 'train_seconds': 23.669228900000235, 'dev': {'Recall@20': 0.07186158980995845, 'NDCG@20': 0.02980452635109901}}
+INFO:root:{'epoch': 16, 'loss': 13.56328327469042, 'train_seconds': 23.430873299999803}
+INFO:root:{'epoch': 17, 'loss': 13.574035832329363, 'train_seconds': 23.247018600000047}
+INFO:root:{'epoch': 18, 'loss': 13.517677820719076, 'train_seconds': 22.943248399999902}
+INFO:root:{'epoch': 19, 'loss': 13.084413880061335, 'train_seconds': 23.857582300000104}
+INFO:root:{'epoch': 20, 'loss': 13.169236566572541, 'train_seconds': 16.84347760000037, 'dev': {'Recall@20': 0.08064845718956475, 'NDCG@20': 0.0346759699719258}}
+INFO:root:{'epoch': 21, 'loss': 13.079288459239812, 'train_seconds': 14.556678699999793}
+INFO:root:{'epoch': 22, 'loss': 13.01291610565994, 'train_seconds': 13.834448399999928, 'dev': {'Recall@20': 0.08310060622573394, 'NDCG@20': 0.03593816694580041}}
+INFO:root:Load model from C:\Users\<user>\Desktop\机器学习\学期大作业\ReChorus\results\extension_sampling_importance_s2\best.pt
+INFO:root:{
+  "dev": {
+    "Recall@10": 0.05326612628567536,
+    "NDCG@10": 0.028437287708454214,
+    "Recall@20": 0.08310060622573394,
+    "NDCG@20": 0.03593816694580041
+  },
+  "test": {
+    "Recall@10": 0.03616919828349568,
+    "NDCG@10": 0.019141790200164502,
+    "Recall@20": 0.05708058034193856,
+    "NDCG@20": 0.024374882582150637
+  },
+  "selection_metric": "Recall@20",
+  "best_epoch": 22,
+  "epochs_completed": 22,
+  "stop_reason": "time_budget",
+  "elapsed_seconds": 660.6914078,
+  "parameters": 5239923,
+  "training_examples_per_epoch": 14681,
+  "python": "3.13.3",
+  "torch": "2.11.0+cpu",
+  "numpy": "2.2.4",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "rechorus_commit": "c164ec4303cc20ddcfbd1b57de366a481811d1e5",
+  "protocol": "user-macro full ranking; train-only model input; train mask for dev; train+dev mask for test"
+}

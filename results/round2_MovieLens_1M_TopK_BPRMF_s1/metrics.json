@@ -1,0 +1,26 @@
+{
+  "dev": {
+    "Recall@10": 0.06334064696327399,
+    "NDCG@10": 0.09521026676050626,
+    "Recall@20": 0.09463521285495885,
+    "NDCG@20": 0.09664579228336041
+  },
+  "test": {
+    "Recall@10": 0.07072102637220641,
+    "NDCG@10": 0.09082022918432504,
+    "Recall@20": 0.10393730075676381,
+    "NDCG@20": 0.09620602778452797
+  },
+  "best_epoch": 25,
+  "epochs_completed": 27,
+  "stop_reason": "time_budget",
+  "elapsed_seconds": 302.9552307999984,
+  "parameters": 586176,
+  "training_examples_per_epoch": 568731,
+  "python": "3.13.3",
+  "torch": "2.11.0+cpu",
+  "numpy": "2.2.4",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "rechorus_commit": "c164ec4303cc20ddcfbd1b57de366a481811d1e5",
+  "protocol": "user-macro full ranking; train-only model input; train mask for dev; train+dev mask for test"
+}

@@ -1,0 +1,238 @@
+{
+  "groups": {
+    "main/MovieLens_1M_TopK/BPRMF": {
+      "runs": [
+        "round2_MovieLens_1M_TopK_BPRMF_s0",
+        "round2_MovieLens_1M_TopK_BPRMF_s1",
+        "round2_MovieLens_1M_TopK_BPRMF_s2"
+      ],
+      "n": 3,
+      "selection_metric": "NDCG@20",
+      "Recall@20_mean": 0.10590216169438654,
+      "Recall@20_sample_std": 0.0017527108697609505,
+      "NDCG@20_mean": 0.09462782050518205,
+      "NDCG@20_sample_std": 0.0017295000535218008,
+      "stops": [
+        "time_budget",
+        "time_budget",
+        "time_budget"
+      ]
+    },
+    "main/MovieLens_1M_TopK/LightGCN": {
+      "runs": [
+        "round2_MovieLens_1M_TopK_LightGCN_s0",
+        "round2_MovieLens_1M_TopK_LightGCN_s1",
+        "round2_MovieLens_1M_TopK_LightGCN_s2"
+      ],
+      "n": 3,
+      "selection_metric": "NDCG@20",
+      "Recall@20_mean": 0.08627690680263955,
+      "Recall@20_sample_std": 0.0014907619378413833,
+      "NDCG@20_mean": 0.0793362832711833,
+      "NDCG@20_sample_std": 0.0005500417132075978,
+      "stops": [
+        "time_budget",
+        "time_budget",
+        "time_budget"
+      ]
+    },
+    "main/MovieLens_1M_TopK/DiffRec": {
+      "runs": [
+        "round2_MovieLens_1M_TopK_DiffRec_s0",
+        "round2_MovieLens_1M_TopK_DiffRec_s1",
+        "round2_MovieLens_1M_TopK_DiffRec_s2"
+      ],
+      "n": 3,
+      "selection_metric": "NDCG@20",
+      "Recall@20_mean": 0.10709366279411688,
+      "Recall@20_sample_std": 0.0018624628170491669,
+      "NDCG@20_mean": 0.09009779281913238,
+      "NDCG@20_sample_std": 0.0013707395285498824,
+      "stops": [
+        "early_stopping",
+        "early_stopping",
+        "early_stopping"
+      ]
+    },
+    "main/Grocery_and_Gourmet_Food/BPRMF": {
+      "runs": [
+        "round2_Grocery_and_Gourmet_Food_BPRMF_s0",
+        "round2_Grocery_and_Gourmet_Food_BPRMF_s1",
+        "round2_Grocery_and_Gourmet_Food_BPRMF_s2"
+      ],
+      "n": 3,
+      "selection_metric": "NDCG@20",
+      "Recall@20_mean": 0.06171241741025816,
+      "Recall@20_sample_std": 0.00036043202929835584,
+      "NDCG@20_mean": 0.02684886739052599,
+      "NDCG@20_sample_std": 0.0006030422417340705,
+      "stops": [
+        "time_budget",
+        "early_stopping",
+        "early_stopping"
+      ]
+    },
+    "main/Grocery_and_Gourmet_Food/LightGCN": {
+      "runs": [
+        "round2_Grocery_and_Gourmet_Food_LightGCN_s0",
+        "round2_Grocery_and_Gourmet_Food_LightGCN_s1",
+        "round2_Grocery_and_Gourmet_Food_LightGCN_s2"
+      ],
+      "n": 3,
+      "selection_metric": "NDCG@20",
+      "Recall@20_mean": 0.05873805144971959,
+      "Recall@20_sample_std": 0.008223723632767126,
+      "NDCG@20_mean": 0.023836091447487082,
+      "NDCG@20_sample_std": 0.0027321388016963437,
+      "stops": [
+        "time_budget",
+        "early_stopping",
+        "epoch_limit"
+      ]
+    },
+    "main/Grocery_and_Gourmet_Food/DiffRec": {
+      "runs": [
+        "round2_Grocery_and_Gourmet_Food_DiffRec_s0",
+        "round2_Grocery_and_Gourmet_Food_DiffRec_s1",
+        "round2_Grocery_and_Gourmet_Food_DiffRec_s2"
+      ],
+      "n": 3,
+      "selection_metric": "NDCG@20",
+      "Recall@20_mean": 0.0530163703653248,
+      "Recall@20_sample_std": 0.0008126390195115378,
+      "NDCG@20_mean": 0.02252058953051372,
+      "NDCG@20_sample_std": 0.0007919394012493147,
+      "stops": [
+        "time_budget",
+        "time_budget",
+        "time_budget"
+      ]
+    },
+    "sampling/MovieLens/importance": {
+      "runs": [
+        "paperstudy_MovieLens_DiffRec_importance_s0",
+        "paperstudy_MovieLens_DiffRec_importance_s1",
+        "paperstudy_MovieLens_DiffRec_importance_s2"
+      ],
+      "n": 3,
+      "selection_metric": "Recall@20",
+      "Recall@20_mean": 0.10870182580636828,
+      "Recall@20_sample_std": 0.00556439093110215,
+      "NDCG@20_mean": 0.08894859482077112,
+      "NDCG@20_sample_std": 0.0016297709576172902,
+      "stops": [
+        "early_stopping",
+        "early_stopping",
+        "early_stopping"
+      ]
+    },
+    "sampling/Grocery/importance": {
+      "runs": [
+        "extension_sampling_importance_s0",
+        "extension_sampling_importance_s1",
+        "extension_sampling_importance_s2"
+      ],
+      "n": 3,
+      "selection_metric": "Recall@20",
+      "Recall@20_mean": 0.05587721090752219,
+      "Recall@20_sample_std": 0.0012639616429141315,
+      "NDCG@20_mean": 0.02407026197333788,
+      "NDCG@20_sample_std": 0.0007282309921798445,
+      "stops": [
+        "time_budget",
+        "time_budget",
+        "time_budget"
+      ]
+    },
+    "sampling/MovieLens/uniform": {
+      "runs": [
+        "paperstudy_MovieLens_DiffRec_uniform_s0",
+        "paperstudy_MovieLens_DiffRec_uniform_s1",
+        "paperstudy_MovieLens_DiffRec_uniform_s2"
+      ],
+      "n": 3,
+      "selection_metric": "Recall@20",
+      "Recall@20_mean": 0.10349924347058864,
+      "Recall@20_sample_std": 0.009571793455798207,
+      "NDCG@20_mean": 0.08782243094995949,
+      "NDCG@20_sample_std": 0.004387243292082142,
+      "stops": [
+        "early_stopping",
+        "epoch_limit",
+        "early_stopping"
+      ]
+    },
+    "sampling/Grocery/uniform": {
+      "runs": [
+        "extension_sampling_uniform_s0",
+        "extension_sampling_uniform_s1",
+        "extension_sampling_uniform_s2"
+      ],
+      "n": 3,
+      "selection_metric": "Recall@20",
+      "Recall@20_mean": 0.052040051767590766,
+      "Recall@20_sample_std": 0.0018137084606899164,
+      "NDCG@20_mean": 0.021627343334021314,
+      "NDCG@20_sample_std": 0.0008479942137381988,
+      "stops": [
+        "time_budget",
+        "time_budget",
+        "time_budget"
+      ]
+    },
+    "target/x0": {
+      "runs": [
+        "extension_target_x0_s0",
+        "extension_target_x0_s1",
+        "extension_target_x0_s2"
+      ],
+      "n": 3,
+      "selection_metric": "Recall@20",
+      "Recall@20_mean": 0.10870182580636828,
+      "Recall@20_sample_std": 0.00556439093110215,
+      "NDCG@20_mean": 0.08894859482077112,
+      "NDCG@20_sample_std": 0.0016297709576172902,
+      "stops": [
+        "early_stopping",
+        "early_stopping",
+        "early_stopping"
+      ]
+    },
+    "target/eps": {
+      "runs": [
+        "extension_target_eps_s0",
+        "extension_target_eps_s1",
+        "extension_target_eps_s2"
+      ],
+      "n": 3,
+      "selection_metric": "Recall@20",
+      "Recall@20_mean": 0.008765848190036934,
+      "Recall@20_sample_std": 0.002162740442531333,
+      "NDCG@20_mean": 0.00790900243413041,
+      "NDCG@20_sample_std": 0.001223515213722076,
+      "stops": [
+        "early_stopping",
+        "early_stopping",
+        "early_stopping"
+      ]
+    }
+  },
+  "record_count": 36,
+  "data_sha256": {
+    "data\\MovieLens_1M_TopK\\train.csv": "dcd0b0d7956395d93dea89b1ea0c7129bb04a0d8f5d2811de36776c4d9fe8fe9",
+    "data\\MovieLens_1M_TopK\\dev.csv": "bc0faacbfa6cee7080738e6a85876ac0f221940192da5c220b76453a9f5f6247",
+    "data\\MovieLens_1M_TopK\\test.csv": "f04a87e8d02937751971158bd397b870bfe09491ce808dfecfd1f58c8340874e",
+    "data\\Grocery_and_Gourmet_Food\\train.csv": "026610b38a04930b84468cd6a7407ec9de52393d42eff910d9783856f21adaa6",
+    "data\\Grocery_and_Gourmet_Food\\dev.csv": "524aeba840c7170281902406f394071bb8d4d8ffc4185d80ed7d1bc3ab03de32",
+    "data\\Grocery_and_Gourmet_Food\\test.csv": "9d5591a373a17575f2988f5b5951fa5027fb695c53ce0f857f9497168db51f20"
+  },
+  "checks": [
+    "12 groups have exactly seeds 0/1/2 and consistent recorded source hashes within each group",
+    "36 run records: validation checkpoint, history length, finite test metrics verified",
+    "Current data SHA256 matches each run record",
+    "Author snapshots match recorded SHA256",
+    "All 12 summary CSV rows used by the report match recomputed means and sample SDs",
+    "Current model/evaluation source matches target experiment; original launcher retained",
+    "Repeated/reused configurations are not counted as extra seeds"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "forward_backward_equivalence": true,
+  "optimizer_step_equivalence": true,
+  "original_checkpoint_format_compatible": true,
+  "nodes": 8761,
+  "nnz": 806554,
+  "seconds": {
+    "coo": 0.6872671999999511,
+    "csr": 0.4629487000001973,
+    "cached_csr": 0.03243990000009944
+  }
+}

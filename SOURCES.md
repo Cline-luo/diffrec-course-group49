@@ -1,5 +1,8 @@
 # 来源与实现边界
 
+补充对齐实验直接采用作者固定提交 `e42532f5f329a5f1c5230f05ad7e2930d77b9f75` 的 `datasets/ml-1m_clean.rar` 及 `DiffRec/inference.py` 发布配置，来源与下载哈希见 `references/paper_alignment/downloads.json`。该固定提交针对本轮下载；不追认历史文件的提交来源。
+新实验训练入口、作者舍入选模与早停约定在 `scripts/run_paper_experiment.py`、`paper_alignment_runner.py`。`paper_graph_ops.py` 对固定邻接矩阵缓存CSR及转置，以相同前向和梯度加速CPU LightGCN；缓存不写入检查点。它不改变旧src模型或评估代码，真实图上的前向、梯度、一次Adam更新与检查点兼容检查见 `results/paperalign_cpu_graph_check.json`。这属于计算实现优化，不宣称新推荐算法。
+
 - ReChorus: https://github.com/THUwangcy/ReChorus ，下载基线提交 `c164ec4303cc20ddcfbd1b57de366a481811d1e5`。保留原仓库 MIT LICENSE。
 - DiffRec: https://github.com/YiyanXu/DiffRec 。参考 `DiffRec/models/DNN.py` 与 `DiffRec/models/gaussian_diffusion.py`，下载于 2026-11-29。
 - 论文：Wang 等，Diffusion Recommender Model，SIGIR 2023，https://doi.org/10.1145/3539618.3591663 。

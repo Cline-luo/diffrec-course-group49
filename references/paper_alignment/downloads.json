@@ -1,0 +1,46 @@
+{
+  "repository": "https://github.com/YiyanXu/DiffRec",
+  "commit": "e42532f5f329a5f1c5230f05ad7e2930d77b9f75",
+  "files": {
+    "datasets/ml-1m_clean.rar": {
+      "url": "https://raw.githubusercontent.com/YiyanXu/DiffRec/e42532f5f329a5f1c5230f05ad7e2930d77b9f75/datasets/ml-1m_clean.rar",
+      "bytes": 1642188,
+      "sha256": "407d6f1deac6e373c3a7157ce9cf974fcd42f43967d7f0cfaa25b01bc2521050"
+    },
+    "DiffRec/main.py": {
+      "url": "https://raw.githubusercontent.com/YiyanXu/DiffRec/e42532f5f329a5f1c5230f05ad7e2930d77b9f75/DiffRec/main.py",
+      "bytes": 8485,
+      "sha256": "f08116791fcbdc867846bbf03f32a717296bea3dd2289cb9dafaf7576a74e0de"
+    },
+    "DiffRec/inference.py": {
+      "url": "https://raw.githubusercontent.com/YiyanXu/DiffRec/e42532f5f329a5f1c5230f05ad7e2930d77b9f75/DiffRec/inference.py",
+      "bytes": 7498,
+      "sha256": "1ffb10ea64739de8ca8e7f18a516da6b8e57bf17c03911249e4afbc1c10ca77d"
+    },
+    "DiffRec/data_utils.py": {
+      "url": "https://raw.githubusercontent.com/YiyanXu/DiffRec/e42532f5f329a5f1c5230f05ad7e2930d77b9f75/DiffRec/data_utils.py",
+      "bytes": 1689,
+      "sha256": "55febabc2d0b4797111d053fd8c61db4559b5faabd4372f9c4d523e67a282822"
+    },
+    "DiffRec/evaluate_utils.py": {
+      "url": "https://raw.githubusercontent.com/YiyanXu/DiffRec/e42532f5f329a5f1c5230f05ad7e2930d77b9f75/DiffRec/evaluate_utils.py",
+      "bytes": 2812,
+      "sha256": "36a7368e85f6e3d81b83b33a87f40588eb14d6bbeb0375721794b73d2bc87879"
+    },
+    "DiffRec/run.sh": {
+      "url": "https://raw.githubusercontent.com/YiyanXu/DiffRec/e42532f5f329a5f1c5230f05ad7e2930d77b9f75/DiffRec/run.sh",
+      "bytes": 542,
+      "sha256": "91920563a863c8182af7e95a3ca9f4f69ce97af5b975003cda26d747b97a7150"
+    },
+    "DiffRec/models/DNN.py": {
+      "url": "https://raw.githubusercontent.com/YiyanXu/DiffRec/e42532f5f329a5f1c5230f05ad7e2930d77b9f75/DiffRec/models/DNN.py",
+      "bytes": 3752,
+      "sha256": "eabd07f92e131be32eeefbe6a3a60ee01d74e1f43defa2e4048b042050e8d3f5"
+    },
+    "DiffRec/models/gaussian_diffusion.py": {
+      "url": "https://raw.githubusercontent.com/YiyanXu/DiffRec/e42532f5f329a5f1c5230f05ad7e2930d77b9f75/DiffRec/models/gaussian_diffusion.py",
+      "bytes": 14591,
+      "sha256": "1eaba3a5f38577699759cfeaf1b6a458710f83dd7a3b6aa23f6da9bd15f49c09"
+    }
+  }
+}

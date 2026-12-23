@@ -1,0 +1,87 @@
+{
+  "completed": {
+    "paperalign_author_DiffRec_s1": {
+      "dev": {
+        "Recall@10": 0.06473272425499535,
+        "NDCG@10": 0.08568517606726925,
+        "Recall@20": 0.11200936466809755,
+        "NDCG@20": 0.09781896625817864
+      },
+      "test": {
+        "Recall@10": 0.09811048308023299,
+        "NDCG@10": 0.08429698865479618,
+        "Recall@20": 0.1688300239686363,
+        "NDCG@20": 0.10844464992689345
+      },
+      "selection_metric": "Recall@20",
+      "best_epoch": 5,
+      "epochs_completed": 24,
+      "stop_reason": "early_stopping",
+      "elapsed_seconds": 263.91670969999996,
+      "parameters": 3622320,
+      "training_examples_per_epoch": 5949,
+      "python": "3.13.3",
+      "torch": "2.11.0+cpu",
+      "numpy": "2.2.4",
+      "platform": "Windows-11-10.0.26300-SP0",
+      "rechorus_commit": "c164ec4303cc20ddcfbd1b57de366a481811d1e5",
+      "protocol": "user-macro full ranking; train-only model input; train mask for dev; train+dev mask for test"
+    },
+    "paperalign_author_BPRMF_s1": {
+      "dev": {
+        "Recall@10": 0.06225048372582707,
+        "NDCG@10": 0.08299671775455204,
+        "Recall@20": 0.1105901497676029,
+        "NDCG@20": 0.09625844823666915
+      },
+      "test": {
+        "Recall@10": 0.09321506155736971,
+        "NDCG@10": 0.08152474275286335,
+        "Recall@20": 0.15858123785449715,
+        "NDCG@20": 0.10373286596548612
+      },
+      "selection_metric": "Recall@20",
+      "best_epoch": 50,
+      "epochs_completed": 69,
+      "stop_reason": "early_stopping",
+      "elapsed_seconds": 411.7940429,
+      "parameters": 560704,
+      "training_examples_per_epoch": 403277,
+      "python": "3.13.3",
+      "torch": "2.11.0+cpu",
+      "numpy": "2.2.4",
+      "platform": "Windows-11-10.0.26300-SP0",
+      "rechorus_commit": "c164ec4303cc20ddcfbd1b57de366a481811d1e5",
+      "protocol": "user-macro full ranking; train-only model input; train mask for dev; train+dev mask for test"
+    },
+    "paperalign_author_LightGCN_s1": {
+      "dev": {
+        "Recall@10": 0.060374863262953826,
+        "NDCG@10": 0.08568852242797402,
+        "Recall@20": 0.10755690193905823,
+        "NDCG@20": 0.0977508349609587
+      },
+      "test": {
+        "Recall@10": 0.088093272936067,
+        "NDCG@10": 0.08037929734584609,
+        "Recall@20": 0.151543402713415,
+        "NDCG@20": 0.10114866125828266
+      },
+      "selection_metric": "Recall@20",
+      "best_epoch": 90,
+      "epochs_completed": 109,
+      "stop_reason": "early_stopping",
+      "elapsed_seconds": 1222.5362247000003,
+      "parameters": 560704,
+      "training_examples_per_epoch": 403277,
+      "python": "3.13.3",
+      "torch": "2.11.0+cpu",
+      "numpy": "2.2.4",
+      "platform": "Windows-11-10.0.26300-SP0",
+      "rechorus_commit": "c164ec4303cc20ddcfbd1b57de366a481811d1e5",
+      "protocol": "user-macro full ranking; train-only model input; train mask for dev; train+dev mask for test"
+    }
+  },
+  "failures": {},
+  "remaining": []
+}

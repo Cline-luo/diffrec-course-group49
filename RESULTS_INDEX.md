@@ -4,6 +4,7 @@
 
 | 报告用途 | 数据与种子 | 选模指标和网络 | 结果文件 | 需要说明 |
 |---|---|---|---|---|
+| 作者数据与发布配置对齐补充 | 作者MovieLens clean，只有种子1 | 验证Recall@20四位舍入选模；DiffRec [200,600]、T=40 | results/PAPER_ALIGNMENT_RESULTS.md | 三模型均早停；DiffRec两项最高，但为单种子，基线未完整复制论文最优参数 |
 | 课程主对比：DiffRec、BPRMF、LightGCN | 两数据集，0/1/2 | 验证NDCG@20；DiffRec [64] | results/ROUND2_RESULTS.md | 统一协议，但不是论文规模；11组触及时间预算 |
 | 重要性采样机制：MovieLens | MovieLens，0/1/2 | 验证Recall@20；[300] | results/PAPER_STUDY_RESULTS.md | 均值优势主要由一个种子的较大正差贡献 |
 | 重要性采样机制：Grocery | Grocery，0/1/2 | 验证Recall@20；[300] | results/MECHANISM_EXTENSION_RESULTS.md中的采样部分 | 三种子均为正差，但六组均触及时间预算 |

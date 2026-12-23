@@ -1,0 +1,6 @@
+{
+  "forty_step_author_loss_and_inference": true,
+  "author_metric_rounding": true,
+  "author_early_stop_before_best_plus_20": true,
+  "rounded_ties_keep_first": true
+}

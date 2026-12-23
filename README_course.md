@@ -1,5 +1,11 @@
 # DiffRec 课程复现
 
+## 最新补充：MovieLens作者设置对齐
+
+直接采用作者发布的ml-1m_clean划分：5949用户、2810物品，训练403277、验证110722、测试57532条；DiffRec使用作者发布配置[200,600]、40步、AdamW学习率.001等参数。三个模型均按作者的验证Recall@20舍入选模和早停约定完成，未触及3600秒保护预算。
+种子1的测试Recall@20 / NDCG@20：BPRMF为0.15858 / 0.10373，LightGCN为0.15154 / 0.10115，DiffRec为0.16883 / 0.10844。当前轮DiffRec两项领先，但这是单种子补充，不能报告多种子标准差或移用原文的显著性结论；基线仍为ReChorus实现与固定参数，未复制论文的全部搜索。
+方案见 `PAPER_ALIGNMENT_PROTOCOL.md`，结果见 `results/PAPER_ALIGNMENT_RESULTS.md`。入口 `scripts/run_paper_alignment.py` 保留冻结清单和完整记录；汇总 `python scripts/summarize_author_alignment.py`。旧两数据集三种子实验仍为独立历史主对比，不能跨协议混表。
+
 收官入口：`FINAL_REPRODUCTION.md`。第49组，编程成员（[student-id-redacted]，主要编程）、论文成员（[student-id-redacted]，论文梳理）；本组仓库为 https://github.com/Cline-luo/diffrec-course-group49 ，正式报告、代码与数据已整理，课程平台提交由小组完成。
 迁移后运行使用 `scripts/replay_experiments.py`；旧清单保留历史绝对路径。检查使用 `python scripts/verify_submission.py` 与15项单元测试。当前目录不需要Git元数据也能训练，来源提交号缺失时记录null，源码哈希仍照常保存。
 

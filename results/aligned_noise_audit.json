@@ -1,0 +1,13 @@
+{
+  "runs": 12,
+  "new_runs": 9,
+  "reused_runs": 3,
+  "only_noise_scale_varies": true,
+  "source_and_data_hashes_verified": true,
+  "seed_sets_identical": true,
+  "first_rounded_best_checkpoint_verified": true,
+  "ddof": 1,
+  "new_budget_stops": 0,
+  "zero_noise_semantics": "no forward noise; unit loss weights; still 40 network calls at inference",
+  "main_configuration_not_reselected": true
+}

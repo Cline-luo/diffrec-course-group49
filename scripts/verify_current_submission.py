@@ -22,6 +22,10 @@ def main():
         np.testing.assert_array_equal(original,converted[['user_id','item_id']].to_numpy()-1)
         assert len(original)==metadata['interactions'][phase]
     summarize_tuned_results.main()
+    if (ROOT/'results/aligned_noise_manifest.json').exists():
+        import summarize_aligned_noise
+        summarize_aligned_noise.main()
+        print('PASS: aligned author-split noise exploration: 12 records, 9 new and 3 reused, separately verified')
     print(f"PASS: latest 9 final runs + 28 tuning/refit records; legacy {old['record_count']} records separately verified; author arrays match CSVs")
 
 

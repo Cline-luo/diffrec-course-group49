@@ -6,11 +6,13 @@
 
 ## 当前正式报告与离线提交包
 
-正式报告已以作者MovieLens clean划分上的最新三种子结果为主要性能证据，第5节单列旧框架双数据集及旧机制实验。最新主表见results/PAPER_TUNED_RESULTS.md；旧双数据集见ROUND2_RESULTS.md。两套数据、选模规则、网络和预算不同，不能混表或将跨阶段变化解释为单因素收益。
+报告第4.1节已补充与主实验统一的三种子噪声强度探索，结果见results/ALIGNED_NOISE_RESULTS.md。12条记录中9条新增、3条复用.005主表，不能合并为额外种子；新增均正常早停。运行入口scripts/run_aligned_noise.py，汇总scripts/summarize_aligned_noise.py。verify_current_submission.py会同时核对这组记录。源码、完整实验记录及脱敏在线报告随本项目公开。
+
+正式报告已以作者MovieLens clean划分上的最新三种子结果为主要性能证据，第5节单列其他数据划分与轻量配置下的补充探索。最新主表见results/PAPER_TUNED_RESULTS.md；框架双数据集见ROUND2_RESULTS.md。两套数据、选模规则、网络和预算不同，不能混表或将跨阶段变化解释为单因素收益。
 
 提交包现在包含MovieLens_1M_PaperClean、MovieLens_1M_TopK和Grocery_and_Gourmet_Food三套处理数据；前者附作者原始三个数值NPY数组，后两者保留课程框架实验。最新九组正式运行记录、22组搜索与6组候选复训记录完整保留；另保留最新三个模型种子0检查点及下文历史检查点。
 
-在ReChorus目录执行 `python scripts/verify_current_submission.py` 可离线核对新旧记录、原始作者数组与转换CSV、源码/数据哈希及统计量，并重建最新派生汇总，不启动训练。原 `verify_submission.py` 只检查历史分组，不能单独代替本轮核验。
+在ReChorus目录执行 `python scripts/verify_current_submission.py` 可离线核对不同设置的记录、原始作者数组与转换CSV、源码/数据哈希及统计量，并重建最新派生汇总，不启动训练。原 `verify_submission.py` 只检查历史分组，不能单独代替本轮核验。
 
 `python scripts/run_paper_baseline_tuning.py` 会核对冻结清单并复用已有完成记录，不会把已有记录重复计为新种子。若要真正重新训练，应在独立副本中保留证据、使用独立结果目录，按PAPER_TUNING_PROTOCOL.md的固定参数和脚本命令执行，勿覆盖本提交的原始记录。旧框架实验迁移重跑入口见下文。
 

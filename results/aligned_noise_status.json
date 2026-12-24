@@ -1,0 +1,127 @@
+{
+  "phase": "complete",
+  "completed": {
+    "papertune_final_DiffRec_44136fa355b3_s0": {
+      "scale": 0.005,
+      "seed": 0,
+      "run": "papertune_final_DiffRec_44136fa355b3_s0",
+      "reused": true,
+      "best_epoch": 15,
+      "epochs": 34,
+      "stop_reason": "early_stopping",
+      "seconds": 368.4323045000001
+    },
+    "papertune_final_DiffRec_44136fa355b3_s1": {
+      "scale": 0.005,
+      "seed": 1,
+      "run": "papertune_final_DiffRec_44136fa355b3_s1",
+      "reused": true,
+      "best_epoch": 5,
+      "epochs": 24,
+      "stop_reason": "early_stopping",
+      "seconds": 242.51942150000013
+    },
+    "papertune_final_DiffRec_44136fa355b3_s2": {
+      "scale": 0.005,
+      "seed": 2,
+      "run": "papertune_final_DiffRec_44136fa355b3_s2",
+      "reused": true,
+      "best_epoch": 10,
+      "epochs": 29,
+      "stop_reason": "early_stopping",
+      "seconds": 354.56615509999983
+    },
+    "aligned_noise_scale0_s0": {
+      "scale": 0.0,
+      "seed": 0,
+      "run": "aligned_noise_scale0_s0",
+      "reused": false,
+      "best_epoch": 5,
+      "epochs": 24,
+      "stop_reason": "early_stopping",
+      "seconds": 164.34870900000033
+    },
+    "aligned_noise_scale0_s1": {
+      "scale": 0.0,
+      "seed": 1,
+      "run": "aligned_noise_scale0_s1",
+      "reused": false,
+      "best_epoch": 10,
+      "epochs": 29,
+      "stop_reason": "early_stopping",
+      "seconds": 202.69623850000016
+    },
+    "aligned_noise_scale0_s2": {
+      "scale": 0.0,
+      "seed": 2,
+      "run": "aligned_noise_scale0_s2",
+      "reused": false,
+      "best_epoch": 20,
+      "epochs": 39,
+      "stop_reason": "early_stopping",
+      "seconds": 274.7861263
+    },
+    "aligned_noise_scale0.01_s1": {
+      "scale": 0.01,
+      "seed": 1,
+      "run": "aligned_noise_scale0.01_s1",
+      "reused": false,
+      "best_epoch": 5,
+      "epochs": 24,
+      "stop_reason": "early_stopping",
+      "seconds": 227.8497695000001
+    },
+    "aligned_noise_scale0.01_s0": {
+      "scale": 0.01,
+      "seed": 0,
+      "run": "aligned_noise_scale0.01_s0",
+      "reused": false,
+      "best_epoch": 10,
+      "epochs": 29,
+      "stop_reason": "early_stopping",
+      "seconds": 266.4077192
+    },
+    "aligned_noise_scale0.01_s2": {
+      "scale": 0.01,
+      "seed": 2,
+      "run": "aligned_noise_scale0.01_s2",
+      "reused": false,
+      "best_epoch": 15,
+      "epochs": 34,
+      "stop_reason": "early_stopping",
+      "seconds": 305.8260163
+    },
+    "aligned_noise_scale0.1_s0": {
+      "scale": 0.1,
+      "seed": 0,
+      "run": "aligned_noise_scale0.1_s0",
+      "reused": false,
+      "best_epoch": 10,
+      "epochs": 29,
+      "stop_reason": "early_stopping",
+      "seconds": 256.88188459999947
+    },
+    "aligned_noise_scale0.1_s1": {
+      "scale": 0.1,
+      "seed": 1,
+      "run": "aligned_noise_scale0.1_s1",
+      "reused": false,
+      "best_epoch": 10,
+      "epochs": 29,
+      "stop_reason": "early_stopping",
+      "seconds": 257.91120150000006
+    },
+    "aligned_noise_scale0.1_s2": {
+      "scale": 0.1,
+      "seed": 2,
+      "run": "aligned_noise_scale0.1_s2",
+      "reused": false,
+      "best_epoch": 10,
+      "epochs": 29,
+      "stop_reason": "early_stopping",
+      "seconds": 183.7048777
+    }
+  },
+  "failures": {},
+  "started_unix": 1798112829.1862936
+}

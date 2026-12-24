@@ -2,6 +2,20 @@
 
 本组仓库：https://github.com/Cline-luo/diffrec-course-group49 。
 
+## 最新正式结果与报告
+
+最新主实验采用作者公开MovieLens clean划分，对两个基线按论文范围进行有限预算调参，冻结配置后运行三个模型的种子0/1/2。22组搜索、6组候选复训、9组正式实验均已完成；复训及正式实验全部正常早停，无时间预算触顶。
+
+| 模型 | Recall@20 | NDCG@20 |
+|---|---:|---:|
+| BPRMF | 0.15928 ± 0.00580 | 0.10413 ± 0.00232 |
+| LightGCN | 0.15454 ± 0.00023 | 0.10158 ± 0.00037 |
+| DiffRec | 0.17123 ± 0.00219 | 0.11004 ± 0.00162 |
+
+数值为三个种子的均值±样本标准差；不据此宣称统计显著。坐标搜索不是完整网格，基线实现及dropout位置仍与作者未公开细节存在差异。
+
+[正式报告在线正文](docs/COURSE_REPORT.md) · [最新结果与完整协议边界](results/PAPER_TUNED_RESULTS.md) · [复现与离线提交说明](FINAL_REPRODUCTION.md)。旧框架双数据集与机制实验在报告中单独作为补充，不能和作者划分的新主表混用。GitHub提供源码与结果记录，完整课程提交包另含报告Word/PDF、数据及部分检查点。公开版成员身份信息已脱敏，课堂报告保留完整信息。
+
 第49组：编程成员（[student-id-redacted]，主要编程）、论文成员（[student-id-redacted]，论文梳理）。提交与复现入口见 [FINAL_REPRODUCTION.md](FINAL_REPRODUCTION.md)，正式报告选表见 [RESULTS_INDEX.md](RESULTS_INDEX.md)，历史实验详情见 [README_course.md](README_course.md)。以下保留上游框架说明。
 
 ![logo](./docs/_static/logo2.0.png)

@@ -4,6 +4,7 @@
 
 | 报告用途 | 数据与种子 | 选模指标和网络 | 结果文件 | 需要说明 |
 |---|---|---|---|---|
+| 最新作者划分基线调参与三种子比较 | 作者MovieLens clean，0/1/2 | 验证Recall@20四位舍入；DiffRec发布配置；基线两轮坐标搜索后冻结 | results/PAPER_TUNED_RESULTS.md | 22组搜索、6组复训、9组正式，无失败；复训和正式全部正常早停；搜索非完整网格，基线dropout位置为本项目选择 |
 | 作者数据与发布配置对齐补充 | 作者MovieLens clean，只有种子1 | 验证Recall@20四位舍入选模；DiffRec [200,600]、T=40 | results/PAPER_ALIGNMENT_RESULTS.md | 三模型均早停；DiffRec两项最高，但为单种子，基线未完整复制论文最优参数 |
 | 课程主对比：DiffRec、BPRMF、LightGCN | 两数据集，0/1/2 | 验证NDCG@20；DiffRec [64] | results/ROUND2_RESULTS.md | 统一协议，但不是论文规模；11组触及时间预算 |
 | 重要性采样机制：MovieLens | MovieLens，0/1/2 | 验证Recall@20；[300] | results/PAPER_STUDY_RESULTS.md | 均值优势主要由一个种子的较大正差贡献 |
@@ -20,4 +21,4 @@
 - 描述性优势、三种子同方向、统计显著性是三件不同的事；未做显著性检验就不写“显著优于”。
 - 三种子结果是我们规定的实验质量方案；课程PDF没有规定随机种子数量。
 - 原单种子预测目标报告保留为历史记录；正式报告采用TARGET_MULTISEED_RESULTS.md中的最新三种子统计。
-- 论文结果和本项目结果分别陈述。数据划分仍与原论文不同，没有完整复现L/T/LT-DiffRec或所有原论文实验。
+- 论文结果和本项目结果分别陈述。旧课程实验数据划分不同；最新MovieLens补充已采用作者公开划分，仍有基线实现、有限预算搜索及运行环境差异，没有完整复现L/T/LT-DiffRec或所有原论文实验。

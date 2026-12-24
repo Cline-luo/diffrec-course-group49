@@ -4,6 +4,18 @@
 
 本组代码仓库：https://github.com/Cline-luo/diffrec-course-group49 。本地报告、结果表和源码已整理；报告首页使用此地址。THUwangcy/ReChorus为上游框架来源，与本组仓库分别注明。
 
+## 当前正式报告与离线提交包
+
+正式报告已以作者MovieLens clean划分上的最新三种子结果为主要性能证据，第5节单列旧框架双数据集及旧机制实验。最新主表见results/PAPER_TUNED_RESULTS.md；旧双数据集见ROUND2_RESULTS.md。两套数据、选模规则、网络和预算不同，不能混表或将跨阶段变化解释为单因素收益。
+
+提交包现在包含MovieLens_1M_PaperClean、MovieLens_1M_TopK和Grocery_and_Gourmet_Food三套处理数据；前者附作者原始三个数值NPY数组，后两者保留课程框架实验。最新九组正式运行记录、22组搜索与6组候选复训记录完整保留；另保留最新三个模型种子0检查点及下文历史检查点。
+
+在ReChorus目录执行 `python scripts/verify_current_submission.py` 可离线核对新旧记录、原始作者数组与转换CSV、源码/数据哈希及统计量，并重建最新派生汇总，不启动训练。原 `verify_submission.py` 只检查历史分组，不能单独代替本轮核验。
+
+`python scripts/run_paper_baseline_tuning.py` 会核对冻结清单并复用已有完成记录，不会把已有记录重复计为新种子。若要真正重新训练，应在独立副本中保留证据、使用独立结果目录，按PAPER_TUNING_PROTOCOL.md的固定参数和脚本命令执行，勿覆盖本提交的原始记录。旧框架实验迁移重跑入口见下文。
+
+GitHub提供最新源码、实验记录和docs/COURSE_REPORT.md在线正文，完整课堂提交包另含具名Word/PDF、数据与部分检查点。报告生成脚本、历史报告备份、中断训练和缓存不在提交包中。
+
 ## 环境与验证
 
 在本目录打开终端。已验证Windows、Python 3.13.3、PyTorch 2.11.0+cpu；依赖使用requirements-course.txt，不用上游旧版本requirements.txt覆盖当前环境。
@@ -48,4 +60,4 @@ RESULTS_INDEX.md说明正式报告应引用哪些实验。results/中的config.j
 3. 报告DOCX和PDF首页均应为本组仓库地址，最终提交包内的报告须与外部最新版一致。
 4. 将完整zip上传对分易：期末作业-小组编号(49)-编程成员-论文成员.zip，确认上传与提交状态成功。
 
-远程仓库由用户建立，代码按用户授权发布；课程平台提交由小组在对分易完成。本次更新只补齐发布与报告信息，未重新训练或改动历史实验指标。
+远程仓库由用户建立，代码按用户授权更新；课程平台提交由小组在对分易完成。当前版本已补充作者MovieLens划分、基线调参与三种子实验并更新正式报告，历史实验原始指标保持不变。公开仓库成员身份已脱敏，课堂文档保留完整姓名、学号与分工。

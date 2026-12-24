@@ -1,0 +1,80 @@
+{
+  "model": "LightGCN",
+  "search_trials": 12,
+  "refits": [
+    {
+      "run": "papertune_refit_LightGCN_058d1d6582d1_s1",
+      "model": "LightGCN",
+      "config": {
+        "lr": 0.01,
+        "l2": 1e-06,
+        "dropout": 0.1,
+        "n_layers": 2
+      },
+      "seed": 1,
+      "stage": "refit",
+      "score": 0.1096,
+      "raw_dev_recall20": 0.10964191025585257,
+      "stop_reason": "early_stopping",
+      "epochs": 64,
+      "best_epoch": 45,
+      "seconds": 836.2821887999999
+    },
+    {
+      "run": "papertune_refit_LightGCN_af966264a0ba_s1",
+      "model": "LightGCN",
+      "config": {
+        "lr": 0.01,
+        "l2": 1e-06,
+        "dropout": 0.1,
+        "n_layers": 1
+      },
+      "seed": 1,
+      "stage": "refit",
+      "score": 0.1093,
+      "raw_dev_recall20": 0.10930383875748448,
+      "stop_reason": "early_stopping",
+      "epochs": 69,
+      "best_epoch": 50,
+      "seconds": 749.5824134
+    },
+    {
+      "run": "papertune_refit_LightGCN_625be6e1187d_s1",
+      "model": "LightGCN",
+      "config": {
+        "lr": 0.01,
+        "l2": 1e-06,
+        "dropout": 0.2,
+        "n_layers": 2
+      },
+      "seed": 1,
+      "stage": "refit",
+      "score": 0.1081,
+      "raw_dev_recall20": 0.10812993696775346,
+      "stop_reason": "early_stopping",
+      "epochs": 39,
+      "best_epoch": 20,
+      "seconds": 559.4004716
+    }
+  ],
+  "selected": {
+    "run": "papertune_refit_LightGCN_058d1d6582d1_s1",
+    "model": "LightGCN",
+    "config": {
+      "lr": 0.01,
+      "l2": 1e-06,
+      "dropout": 0.1,
+      "n_layers": 2
+    },
+    "seed": 1,
+    "stage": "refit",
+    "score": 0.1096,
+    "raw_dev_recall20": 0.10964191025585257,
+    "stop_reason": "early_stopping",
+    "epochs": 64,
+    "best_epoch": 45,
+    "seconds": 836.2821887999999
+  },
+  "search_method": "two coordinate sweeps; three best validation candidates refitted",
+  "selection_rule": "rounded validation Recall@20; fixed ordering on ties; no test evaluation"
+}

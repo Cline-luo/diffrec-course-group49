@@ -1,0 +1,76 @@
+{
+  "model": "BPRMF",
+  "search_trials": 10,
+  "refits": [
+    {
+      "run": "papertune_refit_BPRMF_f055d7d38c4a_s1",
+      "model": "BPRMF",
+      "config": {
+        "lr": 0.001,
+        "l2": 1e-06,
+        "dropout": 0.1
+      },
+      "seed": 1,
+      "stage": "refit",
+      "score": 0.1122,
+      "raw_dev_recall20": 0.11219093203453342,
+      "stop_reason": "early_stopping",
+      "epochs": 109,
+      "best_epoch": 90,
+      "seconds": 1116.3438252
+    },
+    {
+      "run": "papertune_refit_BPRMF_d9cfc719da37_s1",
+      "model": "BPRMF",
+      "config": {
+        "lr": 0.001,
+        "l2": 1e-06,
+        "dropout": 0.2
+      },
+      "seed": 1,
+      "stage": "refit",
+      "score": 0.1121,
+      "raw_dev_recall20": 0.11207989782920963,
+      "stop_reason": "early_stopping",
+      "epochs": 109,
+      "best_epoch": 90,
+      "seconds": 1119.0323577000001
+    },
+    {
+      "run": "papertune_refit_BPRMF_29d6aaec046b_s1",
+      "model": "BPRMF",
+      "config": {
+        "lr": 0.001,
+        "l2": 1e-05,
+        "dropout": 0.1
+      },
+      "seed": 1,
+      "stage": "refit",
+      "score": 0.103,
+      "raw_dev_recall20": 0.10302861928242114,
+      "stop_reason": "early_stopping",
+      "epochs": 84,
+      "best_epoch": 65,
+      "seconds": 983.6921636
+    }
+  ],
+  "selected": {
+    "run": "papertune_refit_BPRMF_f055d7d38c4a_s1",
+    "model": "BPRMF",
+    "config": {
+      "lr": 0.001,
+      "l2": 1e-06,
+      "dropout": 0.1
+    },
+    "seed": 1,
+    "stage": "refit",
+    "score": 0.1122,
+    "raw_dev_recall20": 0.11219093203453342,
+    "stop_reason": "early_stopping",
+    "epochs": 109,
+    "best_epoch": 90,
+    "seconds": 1116.3438252
+  },
+  "search_method": "two coordinate sweeps; three best validation candidates refitted",
+  "selection_rule": "rounded validation Recall@20; fixed ordering on ties; no test evaluation"
+}

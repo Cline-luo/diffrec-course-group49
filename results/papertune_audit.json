@@ -1,0 +1,18 @@
+{
+  "final_runs": 9,
+  "seed_sets_equal": true,
+  "all_source_data_hashes_verified": true,
+  "first_rounded_best_checkpoints_verified": true,
+  "no_test_metrics_in_search_or_refits": true,
+  "each_published_candidate_value_visited": true,
+  "full_cartesian_grid": false,
+  "two_coordinate_sweeps_and_top_three_selection_replayed": true,
+  "selection_uses_only_refit_validation": true,
+  "frozen_config_matches_finals": true,
+  "sample_std_ddof": 1,
+  "search_refit_count": 28,
+  "trial_budget_stops": 19,
+  "refit_budget_stops": 0,
+  "final_budget_stops": 0,
+  "summed_training_evaluation_seconds": 15571.8852045
+}

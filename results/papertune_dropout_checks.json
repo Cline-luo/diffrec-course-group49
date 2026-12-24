@@ -1,0 +1,16 @@
+{
+  "BPRMF": {
+    "zero_dropout_predictions_and_gradients_match": true,
+    "nonzero_dropout_effective": true,
+    "training_gradients_finite": true,
+    "eval_dropout_disabled": true,
+    "checkpoint_compatible": true
+  },
+  "LightGCN": {
+    "zero_dropout_predictions_and_gradients_match": true,
+    "nonzero_dropout_effective": true,
+    "training_gradients_finite": true,
+    "eval_dropout_disabled": true,
+    "checkpoint_compatible": true
+  }
+}

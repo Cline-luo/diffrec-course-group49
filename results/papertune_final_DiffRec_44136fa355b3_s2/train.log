@@ -1,0 +1,34 @@
+INFO:root:Reading data from "C:\Users\<user>\Desktop\机器学习\学期大作业\ReChorus\data", dataset = "MovieLens_1M_PaperClean" 
+INFO:root:Counting dataset statistics...
+INFO:root:"# user": 5949, "# item": 2810, "# entry": 571531
+INFO:root:Optimizer: AdamW
+INFO:root:{'epoch': 1, 'loss': 46.781203564352104, 'train_seconds': 5.666157900000144}
+INFO:root:{'epoch': 2, 'loss': 34.35444641188839, 'train_seconds': 2.6316280999999435}
+INFO:root:{'epoch': 3, 'loss': 31.211254319177808, 'train_seconds': 2.449237300000277}
+INFO:root:{'epoch': 4, 'loss': 29.94449578767267, 'train_seconds': 2.5101520000002893}
+INFO:root:{'epoch': 5, 'loss': 28.8981216111429, 'train_seconds': 2.272664099999929, 'dev': {'Recall@20': 0.11018160329738418, 'NDCG@20': 0.09736348422232641}, 'selection_score': 0.1102}
+INFO:root:{'epoch': 6, 'loss': 28.0568190669399, 'train_seconds': 2.3382724999996753}
+INFO:root:{'epoch': 7, 'loss': 27.41159386270205, 'train_seconds': 2.21214289999989}
+INFO:root:{'epoch': 8, 'loss': 26.952534508850235, 'train_seconds': 2.2550482999999986}
+INFO:root:{'epoch': 9, 'loss': 26.521028897822383, 'train_seconds': 2.288271899999927}
+INFO:root:{'epoch': 10, 'loss': 26.35777050697702, 'train_seconds': 2.1244759999999587, 'dev': {'Recall@20': 0.11317629299317294, 'NDCG@20': 0.09854765569760486}, 'selection_score': 0.1132}
+INFO:root:{'epoch': 11, 'loss': 25.904337998068353, 'train_seconds': 2.186604200000147}
+INFO:root:{'epoch': 12, 'loss': 25.749313611823922, 'train_seconds': 2.563459200000125}
+INFO:root:{'epoch': 13, 'loss': 25.471051798783378, 'train_seconds': 2.373289399999976}
+INFO:root:{'epoch': 14, 'loss': 25.223282291015092, 'train_seconds': 2.3541724000001523}
+INFO:root:{'epoch': 15, 'loss': 25.341186989460493, 'train_seconds': 2.305826600000273, 'dev': {'Recall@20': 0.11290023518215699, 'NDCG@20': 0.09893929946687932}, 'selection_score': 0.1129}
+INFO:root:{'epoch': 16, 'loss': 25.093940873528837, 'train_seconds': 4.298491600000034}
+INFO:root:{'epoch': 17, 'loss': 25.15345320867801, 'train_seconds': 3.717222600000241}
+INFO:root:{'epoch': 18, 'loss': 24.961251865967718, 'train_seconds': 4.775047799999811}
+INFO:root:{'epoch': 19, 'loss': 24.719965501492034, 'train_seconds': 5.018274600000041}
+INFO:root:{'epoch': 20, 'loss': 24.770390039762383, 'train_seconds': 5.27186729999994, 'dev': {'Recall@20': 0.1075961477428073, 'NDCG@20': 0.09422464668583785}, 'selection_score': 0.1076}
+INFO:root:{'epoch': 21, 'loss': 24.460647910663774, 'train_seconds': 4.546639099999993}
+INFO:root:{'epoch': 22, 'loss': 24.728560775888493, 'train_seconds': 5.0664018000002216}
+INFO:root:{'epoch': 23, 'loss': 24.5820538884302, 'train_seconds': 5.054549399999814}
+INFO:root:{'epoch': 24, 'loss': 24.27177021294881, 'train_seconds': 4.964692500000183}
+INFO:root:{'epoch': 25, 'loss': 24.417148533186605, 'train_seconds': 5.357339600000159, 'dev': {'Recall@20': 0.10638502021037724, 'NDCG@20': 0.09358398106437195}, 'selection_score': 0.1064}
+INFO:root:{'epoch': 26, 'loss': 24.52491152250035, 'train_seconds': 5.3011381999999685}
+INFO:root:{'epoch': 27, 'loss': 24.403332364506937, 'train_seconds': 4.985895999999684}
+INFO:root:{'epoch': 28, 'loss': 24.34872749276232, 'train_seconds': 5.21237710000014}
+INFO:root:{'epoch': 29, 'loss': 24.060945737435667, 'train_seconds': 4.9959843999999975}
+INFO:root:Load model from C:\Users\<user>\Desktop\机器学习\学期大作业\ReChorus\results\papertune_final_DiffRec_44136fa355b3_s2\best.pt

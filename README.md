@@ -16,6 +16,8 @@
 
 [正式报告在线正文](docs/COURSE_REPORT.md) · [最新结果与完整协议边界](results/PAPER_TUNED_RESULTS.md) · [复现与离线提交说明](FINAL_REPRODUCTION.md)。旧框架双数据集与机制实验在报告中单独作为补充，不能和作者划分的新主表混用。GitHub提供源码与结果记录，完整课程提交包另含报告Word/PDF、数据及部分检查点。公开版成员身份信息已脱敏，课堂报告保留完整信息。
 
+正式报告第5.1节以表格保留旧协议三种子时间步采样对照，第5.2节单独列出旧MovieLens噪声强度探索表（仅种子0、最多10轮）。表前均注明数据、配置及统计口径，不与最新主实验混表或合并样本。
+
 第49组：编程成员（[student-id-redacted]，主要编程）、论文成员（[student-id-redacted]，论文梳理）。提交与复现入口见 [FINAL_REPRODUCTION.md](FINAL_REPRODUCTION.md)，正式报告选表见 [RESULTS_INDEX.md](RESULTS_INDEX.md)，历史实验详情见 [README_course.md](README_course.md)。以下保留上游框架说明。
 
 ![logo](./docs/_static/logo2.0.png)
